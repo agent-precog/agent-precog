@@ -1,0 +1,15 @@
+{
+ "arxiv": {
+  "error": "TimeoutError: The read operation timed out"
+ },
+ "openalex": {
+  "query": "(\"multi-agent\" OR \"multiagent\" OR \"Dec-POMDP\" OR \"decentralized POMDP\" OR \"agent swarm\" OR \"fleet\") AND (\"safety\" OR \"hazard\" OR \"collision\" OR \"emergent\" OR \"cascading failure\" OR (\"catastrophe\" OR \"catastrophic\" OR \"catastrophes\")) AND (\"warehouse\" OR \"logistics\" OR \"industrial\" OR \"enterprise\" OR (\"robot\" OR \"robots\" OR \"robotic\" OR \"robotics\") OR \"AMR\" OR (\"tool call\" OR \"tool calls\" OR \"tool calling\" OR \"tool-calling\") OR (\"LLM agent\" OR \"LLM agents\" OR \"LLM-agent\"))",
+  "hits": 4695,
+  "downloaded": 4695
+ },
+ "semanticscholar": {
+  "query": "(\"multi-agent\" | \"multiagent\" | \"Dec-POMDP\" | \"decentralized POMDP\" | \"agent swarm\" | \"fleet\") + (\"safety\" | \"hazard\" | \"collision\" | \"emergent\" | \"cascading failure\" | (\"catastrophe\" | \"catastrophic\" | \"catastrophes\")) + (\"warehouse\" | \"logistics\" | \"industrial\" | \"enterprise\" | (\"robot\" | \"robots\" | \"robotic\" | \"robotics\") | \"AMR\" | (\"tool call\" | \"tool calls\" | \"tool calling\" | \"tool-calling\") | (\"LLM agent\" | \"LLM agents\" | \"LLM-agent\"))",
+  "hits": 3012,
+  "downloaded": 3011
+ }
+}
