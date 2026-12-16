@@ -7,12 +7,16 @@ name: Living search
 #
 # Modes: count  - report hit counts only (no files changed, no PR)
 #        screen - download, ingest, label, build the review workbook, open a PR
-# The monthly schedule runs pillar 1 in screen mode; other pillars are run on demand until each has had its
-# first manual run.
+# The monthly schedule runs every pillar in screen mode on the 15th, one hour apart so the runs do not hit the
+# APIs together. The pillar is chosen from the cron line that fired; a manual run takes it from the input.
 
 on:
   schedule:
-    - cron: "17 3 15 * *"        # 15th of each month, 03:17 UTC
+    - cron: "17 3 15 * *"        # pillar 1, 15th of each month, 03:17 UTC
+    - cron: "17 4 15 * *"        # pillar 2, 04:17 UTC
+    - cron: "17 5 15 * *"        # pillar 3, 05:17 UTC
+    - cron: "17 6 15 * *"        # pillar 4, 06:17 UTC
+    - cron: "17 7 15 * *"        # pillar 5, 07:17 UTC
   workflow_dispatch:
     inputs:
       pillar:
@@ -32,7 +36,7 @@ permissions:
 
 env:
   AWS_REGION: eu-west-2
-  PILLAR: ${{ github.event.inputs.pillar || '1' }}
+  PILLAR: ${{ github.event.inputs.pillar || (github.event.schedule == '17 4 15 * *' && '2') || (github.event.schedule == '17 5 15 * *' && '3') || (github.event.schedule == '17 6 15 * *' && '4') || (github.event.schedule == '17 7 15 * *' && '5') || '1' }}
   DATABASES: ${{ github.event.inputs.databases || 'arxiv,openalex,semanticscholar' }}
   MODE: ${{ github.event.inputs.mode || 'screen' }}
 
