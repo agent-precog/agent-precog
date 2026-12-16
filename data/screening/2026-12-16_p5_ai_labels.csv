@@ -1,0 +1,565 @@
+record_id,ai_label,ai_code,ai_reason,prompt_version,labelled_on
+arxiv:2612.22045,exclude,E1,"Sensor fusion framework; no runtime safety interception, multi-agent hazard detection, or human takeover aspect.",ta-screen-v4,2026-12-16
+arxiv:2612.17858,include,,"Multi-robot supervision with adaptive event detection, human-in-the-loop situation awareness, and operator intervention support.",ta-screen-v4,2026-12-16
+arxiv:2612.17272,include,,Runtime safety interception via learned dynamics curation; supervisor takeover; crash prevention in autonomous systems.,ta-screen-v4,2026-12-16
+arxiv:2612.16809,include,,"Multi-robot fleet coordination with LLM agents, situation awareness, and signal temporal logic verification for mission safety.",ta-screen-v4,2026-12-16
+arxiv:2612.09684,include,,"Autonomous surgical system with anomaly detection, confidence-based recovery, and proactive surgeon takeover for safety.",ta-screen-v4,2026-12-16
+arxiv:2612.05206,include,,Human intervention learning for frozen VLA residual RL; dual-channel supervision of residual policy and critic bounds.,ta-screen-v4,2026-12-16
+arxiv:2612.03151,include,,Language-guided event detection for multirobot supervision; situation awareness support via multimodal contrastive learning.,ta-screen-v4,2026-12-16
+arxiv:2612.00146,include,,Human-in-the-loop policy correction via AR; operator edits anticipated errors before execution; policy adaptation.,ta-screen-v4,2026-12-16
+arxiv:2611.37248,include,,"Shared autonomy with learned skills, delayed teleoperation, and human takeover for lunar assembly under communication latency.",ta-screen-v4,2026-12-16
+arxiv:2611.35490,exclude,E1,"Aerial combat agent training; no runtime safety interception, multi-agent hazard detection, or human takeover mechanism.",ta-screen-v4,2026-12-16
+arxiv:2611.33582,exclude,E1,Change-point detection in industrial monitoring; no runtime safety interception or multi-agent safety aspect.,ta-screen-v4,2026-12-16
+arxiv:2611.30188,include,,Calibrated confidence-based System 2 takeover; adaptive deferral to foundation models; distillation of interventions into WAM.,ta-screen-v4,2026-12-16
+arxiv:2611.25202,exclude,E2,"Ethical and societal mapping of human-swarm teaming; position paper with no method, system, or empirical study.",ta-screen-v4,2026-12-16
+arxiv:2612.08046,exclude,E1,Symbolic representation comparison for situation awareness; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+arxiv:2604.04280,exclude,E1,Decentralized ergodic coverage for multi-robot monitoring; no runtime safety interception or multi-agent collision/hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1061/(asce)cp.1943-5487.0001016,exclude,E1,VR training for remote robot operation; no runtime safety interception or multi-agent aspect.,ta-screen-v4,2026-12-16
+openalex:W2801486440,exclude,E2,"Policy position on autonomous weapons and meaningful human control; no method, system or empirical study.",ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-51163-9_15,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+doi:10.17605/osf.io/c5x7g,exclude,E2,"Research statement on robot personality and trust repair; incomplete abstract, no method or results reported.",ta-screen-v4,2026-12-16
+openalex:W7167405296,exclude,E2,"Thesis abstract on telerobotic operator cognition; incomplete, no method or empirical results shown.",ta-screen-v4,2026-12-16
+doi:10.1299/jsmermd.2023.1p1-g01,exclude,E1,Situational awareness metric for swarm patrolling; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1049/pbce131e,exclude,E3,Book chapter overview of space robotics and autonomous systems; survey/tutorial level.,ta-screen-v4,2026-12-16
+doi:10.1215/00029831-10575162,exclude,E2,"Literary and historical essay on robots in culture; no technical method, system or empirical study.",ta-screen-v4,2026-12-16
+doi:10.3389/frobt.2025.1616634,exclude,E3,Editorial overview of AI in autonomous systems; survey/tutorial framing of multiple papers.,ta-screen-v4,2026-12-16
+openalex:W7236526827,exclude,E1,Robot adaptation under operator fatigue via RL; no runtime safety interception or multi-agent aspect.,ta-screen-v4,2026-12-16
+openalex:W7224721054,exclude,E1,Game design for telepresence robot operator situational awareness; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1007/s40435-026-02407-4,include,,Deep learning for human action recognition enabling robot adaptive control in HRC; addresses (e) human-robot handoff and (b) world models.,ta-screen-v4,2026-12-16
+openalex:W7212090442,exclude,E1,"Human performance evaluation in HRC under cognitive workload; no runtime safety interception, multi-agent hazard detection, or handoff mechanism.",ta-screen-v4,2026-12-16
+openalex:W3169904497,exclude,E3,"Systematic review and research recommendations for human-automation/robotic integration; survey/roadmap, not a method or empirical study.",ta-screen-v4,2026-12-16
+doi:10.1201/9780429458323-10,exclude,E3,"Chapter on simulation methodologies for human-robot team interaction; tutorial/overview of existing methods, not novel contribution.",ta-screen-v4,2026-12-16
+openalex:W7252357482,exclude,E1,Tablet interface for teleoperated robot monitoring; situational awareness tool but no runtime safety interception or multi-agent aspect.,ta-screen-v4,2026-12-16
+doi:10.5762/kais.2025.26.6.459,exclude,E1,AI surveillance system with autonomous robots for security; MOT and SLAM for tracking but no runtime safety interception or multi-agent collision/hazard detection.,ta-screen-v4,2026-12-16
+openalex:W7239494557,include,,Mixed-Initiative Supervised Autonomy framework with human intervention based on robot self-confidence; addresses (a) runtime deferral and (e) human takeover.,ta-screen-v4,2026-12-16
+doi:10.1016/j.jtcvs.2021.11.005,exclude,E6,No abstract provided; cannot assess eligibility.,ta-screen-v4,2026-12-16
+doi:10.1115/imece-india2026-188563,include,,Explainable AI for HRC safety decision-making with real-time inference; addresses (a) runtime safety monitoring and (e) human trust/awareness.,ta-screen-v4,2026-12-16
+openalex:W2969365749,include,,Semi-autonomous multi-robot USAR with human-robot coordination and task allocation; addresses (a) human intervention and (e) operator workload reduction.,ta-screen-v4,2026-12-16
+openalex:W3035500440,include,,Proactive Adaptive Collaboration Intelligence for HRC with cost-function switching logic for safety and productivity; addresses (a) runtime adaptive control.,ta-screen-v4,2026-12-16
+doi:10.3850/978-981-18-8071-1_p405-cd,exclude,E2,"Position paper on adaptive HRC design principles; no method, system or empirical study reported.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.24224366,include,,KAIROS package for operator verification and takeover protection in teleoperation; addresses (a) runtime intervention and (e) human takeover.,ta-screen-v4,2026-12-16
+doi:10.26021/2290,include,,Semi-autonomous tree-felling robot with tree detection and remote operation; addresses (a) semi-autonomy with human control and (e) operator situational awareness.,ta-screen-v4,2026-12-16
+openalex:W7134244140,include,,Perception-informed adaptive control for physically interactive robots with human guidance and collaborative transportation; addresses (a) runtime adaptation and (e) human-robot handoff.,ta-screen-v4,2026-12-16
+doi:10.1109/iros61738.2026.11776183,include,,"Maritime autonomous ship supervision study on display modality, trust and intervention behavior; addresses (a) human takeover and (e) operator situational awareness.",ta-screen-v4,2026-12-16
+openalex:W7168003103,include,,VR teleoperation framework with visual feedback on robot constraints and rejected commands; addresses (a) runtime control feedback and (e) operator understanding.,ta-screen-v4,2026-12-16
+doi:10.1111/imig.13183,exclude,E1,"Commentary on drones in migration control; social science critique, not a technical method or empirical study on safety interception.",ta-screen-v4,2026-12-16
+doi:10.7236/ijibc.2026.18.2.142,include,,Autonomous disaster robot with evacuation guidance and path planning; addresses (a) autonomous entry with human guidance and (e) evacuation assistance.,ta-screen-v4,2026-12-16
+openalex:W7215233689,exclude,E1,"Fiction-based discussion of autonomous drone regulation; position/vision piece, not a method or empirical study.",ta-screen-v4,2026-12-16
+doi:10.1117/12.3069858,include,,Re-identification-based persistent tracking for multi-robot surveillance; addresses (b) multi-agent state tracking and (c) multi-agent situational awareness.,ta-screen-v4,2026-12-16
+openalex:W7216257305,include,,Autonomous/teleoperated robotic EOD inspection framework with human-in-the-loop and sensor fusion; addresses (a) teleoperation with human control.,ta-screen-v4,2026-12-16
+doi:10.1109/iros61738.2026.11777610,include,,Cable-driven robot for radiological surveys with VR interface for operator situational awareness; addresses (a) autonomous platform with (e) operator awareness.,ta-screen-v4,2026-12-16
+doi:10.1016/j.autcon.2026.107151,exclude,E1,"Human-robot collaboration efficiency study under environmental conditions; no runtime safety interception, multi-agent hazard detection, or handoff mechanism.",ta-screen-v4,2026-12-16
+doi:10.18260/1-2--20271,exclude,E1,Search and rescue robot navigation; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+openalex:W7203850520,include,,Variable autonomy framework with semantic situational awareness for human-robot teams; addresses (e) handoff and (a) runtime deferral.,ta-screen-v4,2026-12-16
+openalex:W7166492324,exclude,E1,"Survey of immersive control rooms for HRT; no method, system or empirical study reported.",ta-screen-v4,2026-12-16
+doi:10.31776/rtcj.8101,include,,"Modular robot systems with autonomy increase, human intervention prevention, and situational awareness; addresses (a) runtime safety interception.",ta-screen-v4,2026-12-16
+doi:10.3389/frobt.2025.1718326,exclude,E3,Editorial introducing human-in-the-loop paradigm for assistive robotics; survey/overview of research topic.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-030-77726-5_1,exclude,E6,No abstract provided; cannot assess content.,ta-screen-v4,2026-12-16
+openalex:W7250748767,exclude,E1,"Robot gas sensing for emergency response; no runtime safety interception, multi-agent hazard detection, or deferral mechanism addressed.",ta-screen-v4,2026-12-16
+openalex:W7221481194,exclude,E7,Abstract in Spanish; not in English.,ta-screen-v4,2026-12-16
+doi:10.32657/10356/72753,include,,Teleoperation interface with safety mechanisms and situational awareness for anthropomorphic robot; addresses (e) human takeover and (a) safety.,ta-screen-v4,2026-12-16
+doi:10.1007/978-981-19-9462-3_4,exclude,E6,No abstract provided; cannot assess content.,ta-screen-v4,2026-12-16
+doi:10.4133/sageep.33-160,include,,"Robotic applique kit with remote interrogation, automated behaviors, and operator cognitive load reduction; addresses (a) runtime safety and (e) teleoperation.",ta-screen-v4,2026-12-16
+doi:10.66556/2786-586x.61.kovba-m,exclude,E1,"Operator assessment methodology for unmanned ground robots; no safety interception, multi-agent hazard, or runtime deferral mechanism.",ta-screen-v4,2026-12-16
+doi:10.31256/hsmr2022.68,include,,Augmented reality for human-robot interaction in surgery with situational awareness and mental workload reduction; addresses (e) human-robot interaction.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-30156-7_1,exclude,E6,No abstract provided; cannot assess content.,ta-screen-v4,2026-12-16
+doi:10.18522/2311-3103-2025-2-129-140,include,,Methodology for increasing autonomy of ground robots via supervisory control and vision-based situational awareness; addresses (a) transition to autonomous operation.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.20679925,include,,"Nuclear robotics with supervised autonomy, human-machine teaming, and radiation-hardened systems for hazardous environments; addresses (a) and (e).",ta-screen-v4,2026-12-16
+doi:10.1007/978-981-96-2332-7_17,exclude,E6,No abstract provided; cannot assess content.,ta-screen-v4,2026-12-16
+doi:10.1117/12.2556226,include,,Multi-robot network routing with reinforcement learning and situation-aware mobility under cyber-physical attacks; addresses (c) multi-agent safety.,ta-screen-v4,2026-12-16
+doi:10.22260/isarc2026/0089,include,,Shared autonomy framework for construction robot teleoperation with mixed reality and safety constraints; addresses (a) runtime safety boundaries and (e) handoff.,ta-screen-v4,2026-12-16
+doi:10.1016/j.procir.2026.02.208,include,,Agentic memory framework for human-robot collaboration with situational resonance and proactive memory-driven control; addresses (e) human-robot handoff.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-35634-6_27,exclude,E6,No abstract provided; cannot assess content.,ta-screen-v4,2026-12-16
+openalex:W2747900184,include,,Bilateral aerial tele-manipulation with multi-robot teams and haptic feedback for situational awareness; addresses (e) teleoperation and multi-agent coordination.,ta-screen-v4,2026-12-16
+doi:10.1061/9780784485224.094,include,,Latency analysis in long-distance robot teleoperation for lunar construction; addresses (d) real-time constraints and (e) operator situational awareness.,ta-screen-v4,2026-12-16
+doi:10.48550/arxiv.2612.13474,include,,CoEvoDAgger framework for robot manipulation with agentic teacher and reversible handback; addresses (a) runtime intervention and (e) human takeover.,ta-screen-v4,2026-12-16
+openalex:W7239198710,exclude,E1,"Philosophical book on AI and psychology; no method, system, formal result or empirical study on safety interception or multi-agent hazards.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.21100998,exclude,E2,Deliverable document specifying autonomy/navigation/safety capabilities; no empirical study or formal result reported.,ta-screen-v4,2026-12-16
+doi:10.2514/6.2025-2154,include,,Framework for human-robot communication and situational awareness; addresses human takeover and mental model estimation.,ta-screen-v4,2026-12-16
+doi:10.3389/fsurg.2025.1744652,exclude,E1,Editorial on surgical education trends; not addressing runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1016/j.robot.2024.104725,include,,Haptic feedback and virtual fixtures for human-robot collaborative transportation; runtime safety constraints and situational awareness.,ta-screen-v4,2026-12-16
+doi:10.3389/frobt.2026.1847221,exclude,E1,"Editorial on AI/robotics for disaster resilience; no specific method, system or empirical study presented.",ta-screen-v4,2026-12-16
+doi:10.1109/iros61738.2026.11777321,exclude,E1,"Teleoperation framework for continuum robots; no runtime safety interception, multi-agent aspect, or latency constraint for safety.",ta-screen-v4,2026-12-16
+doi:10.2813/0022284,exclude,E1,Position paper on law enforcement use of unmanned systems; no method or empirical study on safety mechanisms.,ta-screen-v4,2026-12-16
+doi:10.46364/ejwi.v10i1.1451,exclude,E1,"Comparative case study of cobots in manufacturing; addresses work perception and resilience, not runtime safety interception.",ta-screen-v4,2026-12-16
+doi:10.5220/0015379200004979,include,,Human-robot task scheduling framework with real-time situational awareness monitoring; addresses collaboration and responsive behavior.,ta-screen-v4,2026-12-16
+doi:10.3389/frobt.2025.1564948,exclude,E2,"Editorial on human factors in industrial HRI; no specific method, system or empirical contribution presented.",ta-screen-v4,2026-12-16
+doi:10.3389/frobt.2026.1928993,exclude,E2,Editorial on sensing/learning/control for HRI; abstract incomplete and no specific empirical study or method detailed.,ta-screen-v4,2026-12-16
+doi:10.1061/9780784486979.018,include,,Multimodal teleoperation interface for humanoid robots with haptic feedback and adaptive alerts; addresses situational awareness and safety.,ta-screen-v4,2026-12-16
+doi:10.48448/afzv-1z06,exclude,E1,"Military training on robotic systems; addresses training methods and mental models, not runtime safety interception or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+openalex:W7110580334,include,,Handheld interface for astronaut-robot collaboration on planetary surfaces; addresses human takeover and situational awareness.,ta-screen-v4,2026-12-16
+openalex:W7220548569,exclude,E1,"Cobot system with conversational AI and vision; addresses task efficiency and HRI, not runtime safety interception or multi-agent safety.",ta-screen-v4,2026-12-16
+openalex:W7131327547,exclude,E1,Mixed-reality framework for remote human-robot collaboration; addresses HRI and virtual safety zones but not multi-agent or latency-critical safety.,ta-screen-v4,2026-12-16
+doi:10.64771/ijesat.2026.v26.i4(1).2370,exclude,E1,"IoT wheelchair with obstacle detection and health monitoring; single-agent assistive system, not multi-agent or runtime safety interception.",ta-screen-v4,2026-12-16
+openalex:W7240385116,exclude,E1,"Simulation-based crisis management training for robotic surgery; addresses non-technical skills, not runtime safety interception or multi-agent systems.",ta-screen-v4,2026-12-16
+openalex:W7217101331,include,,Situational awareness assessment of AV testers with multimodal neural evaluation; addresses human supervision and intervention in autonomous systems.,ta-screen-v4,2026-12-16
+doi:10.3389/fnuen.2026.1920600,include,,"Digital twins and ontology for robot-assisted decommissioning; addresses autonomous decision support, hazard identification, and situational awareness.",ta-screen-v4,2026-12-16
+doi:10.1016/j.rcns.2026.01.001,include,,"Multi-source analysis of post-earthquake SAR robotics; identifies challenges in autonomy, communication, situational awareness, and human-robot collaboration.",ta-screen-v4,2026-12-16
+openalex:W3030627241,exclude,E1,"Short course on satellite conjunction assessment; tutorial/educational material, not a research method or empirical study.",ta-screen-v4,2026-12-16
+openalex:W3180219348,exclude,E1,"Human-robot collaborative control for inspection; shared control with vision assistance, not runtime safety interception or multi-agent safety.",ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-63115-3_8,exclude,E6,No abstract provided; cannot assess content.,ta-screen-v4,2026-12-16
+openalex:W7110573081,exclude,E1,"Automation of satellite station-keeping maneuvers; space operations control, not addressing multi-agent safety or runtime interception of autonomous agents.",ta-screen-v4,2026-12-16
+openalex:W3095632462,exclude,E1,Coverage control and scheduling; human-robot teaming but no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1016/b978-0-443-29266-8.00009-8,exclude,E6,Empty abstract; not retrievable.,ta-screen-v4,2026-12-16
+doi:10.46254/sa07.20260082,include,,Digital twin for rover teleoperation under communication latency; addresses (d) real-time inference and (e) human takeover support.,ta-screen-v4,2026-12-16
+openalex:W7125883423,include,,LLM interface for human-robot collaboration with safety considerations and human-in-the-loop control; addresses (e) human handoff and situational awareness.,ta-screen-v4,2026-12-16
+doi:10.57653/inj.2026.04.01.0069,exclude,E1,"Multimodal perception survey; no runtime safety interception, deferral, or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+doi:10.5194/epsc-dps2025-207,include,,Teleoperation system with communication delays and 3D visualization for remote rover operation; addresses (d) latency constraints and (e) human situational awareness.,ta-screen-v4,2026-12-16
+openalex:W7239096996,include,,Situational awareness framework for autonomous surface vessels with collision avoidance; addresses (c) multi-agent collision detection and (a) runtime safety interception.,ta-screen-v4,2026-12-16
+doi:10.1002/rcs.70198,include,,Dual-modal safety framework with visual collision warnings and haptic feedback for teleoperated bronchoscopy; addresses (a) runtime safety interception and (e) human situational awareness.,ta-screen-v4,2026-12-16
+doi:10.3389/fnbot.2026.2033135,include,,"Adaptive task allocation with human-in-the-loop, workload management, and control transfer to humans; addresses (e) human takeover and deferral mechanisms.",ta-screen-v4,2026-12-16
+doi:10.1007/s11701-026-04377-3,exclude,E6,Empty abstract; not retrievable.,ta-screen-v4,2026-12-16
+doi:10.1109/ictbig68706.2025.11752153,exclude,E1,AR and DNN for human-robot collaboration; no runtime safety interception or multi-agent hazard detection mechanism.,ta-screen-v4,2026-12-16
+doi:10.7771/3067-4883.2040,include,,Teleoperation interface design for demolition robots addressing operator situational awareness and safety challenges; addresses (e) human takeover and situational awareness.,ta-screen-v4,2026-12-16
+doi:10.1061/9780784486979.057,include,,Visual interface design for teleoperated lunar construction robots under time delays; addresses (d) latency constraints and (e) human situational awareness.,ta-screen-v4,2026-12-16
+doi:10.12716/1001.18.04.15,exclude,E1,MASS remote operation situational awareness; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.3389/fsci.2026.1838651,exclude,E2,"Position paper on human-robot surgical partnerships; no method, system or empirical study reported.",ta-screen-v4,2026-12-16
+openalex:W7110539718,include,,Feedback mechanisms for takeover in semi-autonomous vehicles; addresses (e) human takeover and trust in control transitions.,ta-screen-v4,2026-12-16
+doi:10.1109/icme66108.2026.11790783,include,,VR study of takeover request modalities under varying workload in autonomous driving; addresses (e) human takeover effectiveness.,ta-screen-v4,2026-12-16
+doi:10.5762/kais.2026.27.11.598,include,,Smart rail robot system for fire detection with AI-based anomaly detection and operator situational awareness support; addresses (c) hazard detection and (e) situational awareness.,ta-screen-v4,2026-12-16
+openalex:W7210862415,exclude,E1,Heterogeneous robot coordination for post-disaster exploration; no runtime safety interception or multi-agent collision/hazard detection.,ta-screen-v4,2026-12-16
+doi:10.6084/m9.figshare.33188451,include,,Telepresence robot with context-aware communication and LLM reasoning for remote operator situational awareness; addresses (e) human situational awareness and handoff.,ta-screen-v4,2026-12-16
+doi:10.1061/9780784486979.002,include,,Mixed-reality teleoperation for humanoid robots with real-time perception and safety-aware simulation; addresses (d) latency constraints and (e) human control.,ta-screen-v4,2026-12-16
+doi:10.1016/j.procir.2025.02.173,include,,AR-supported dynamic task allocation in human-robot collaboration with adaptive work distribution; addresses (e) human-in-the-loop task deferral.,ta-screen-v4,2026-12-16
+doi:10.1061/9780784486436.115,include,,LLM-based proactive plan adaptation with vision-based engagement monitoring for robot task fluency; addresses (e) human situational awareness and error prevention.,ta-screen-v4,2026-12-16
+openalex:W2912546360,include,,UTACC system for human-machine teaming with situational awareness and communication interface design; addresses (e) human situational awareness in multi-agent teams.,ta-screen-v4,2026-12-16
+openalex:W7164457444,include,,VLM-based aerial triage for search-and-rescue with operator situational awareness; addresses (c) hazard/victim detection and (e) operator decision support.,ta-screen-v4,2026-12-16
+doi:10.5302/j.icros.2023.23.0116,exclude,E1,Framework for operator situational awareness in teleoperation; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1007/978-981-96-3519-1_27,exclude,E6,No abstract provided; cannot assess.,ta-screen-v4,2026-12-16
+doi:10.1016/j.engappai.2025.110243,exclude,E6,No abstract provided; cannot assess.,ta-screen-v4,2026-12-16
+doi:10.1016/j.trc.2023.104324,exclude,E6,No abstract provided; cannot assess.,ta-screen-v4,2026-12-16
+openalex:W2994475148,exclude,E1,Teleoperation with VR for situational awareness; no runtime safety interception or multi-agent aspect.,ta-screen-v4,2026-12-16
+openalex:W7223078009,include,,PINNs for collision detection in human-robot collaboration; addresses multi-agent safety and real-time inference.,ta-screen-v4,2026-12-16
+doi:10.14264/3ef8031,exclude,E1,Situational awareness for autonomous mining machines; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.23736/s2724-6051.26.07290-3,exclude,E1,Telesurgery over satellite; latency measurement but no safety interception or multi-agent system.,ta-screen-v4,2026-12-16
+doi:10.15187/dw.2024.12.7.4.111,exclude,E1,Passenger situational awareness UI design; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-93736-1_15,exclude,E6,No abstract provided; cannot assess.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-23010-2_70,exclude,E6,No abstract provided; cannot assess.,ta-screen-v4,2026-12-16
+doi:10.1016/j.ergon.2025.103848,exclude,E6,No abstract provided; cannot assess.,ta-screen-v4,2026-12-16
+doi:10.1080/18366503.2026.2763936,include,,Situation awareness framework for remote MASS navigation; addresses human takeover and handoff in safety-critical operations.,ta-screen-v4,2026-12-16
+doi:10.21872/annual2026_16972,include,,Warning signals for takeover during automation failure; addresses human takeover and deferral to human control.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-12385-5_13,exclude,E6,No abstract provided; cannot assess.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.17877256,exclude,E2,"Ontology for situational awareness; no method, system or empirical study reported.",ta-screen-v4,2026-12-16
+openalex:W3111803971,exclude,E1,Train driver situational awareness; no runtime safety interception or multi-agent aspect.,ta-screen-v4,2026-12-16
+openalex:W3114494638,include,,Self-adaptive localisation with situational awareness for robust robot operation under faults and disturbances.,ta-screen-v4,2026-12-16
+doi:10.1201/9781042009169-8,exclude,E2,Position paper on human-automation teaming evolution; no method or empirical study.,ta-screen-v4,2026-12-16
+doi:10.1080/10447318.2026.2664700,exclude,E1,AV interface design for trust; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1109/smc63593.2026.11788583,include,,Takeover performance during automation failure with posture effects; addresses human takeover and deferral.,ta-screen-v4,2026-12-16
+doi:10.3850/978-981-18-8071-1_p165-cd,exclude,E1,Display design for remote ship supervision; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+openalex:W7236890142,include,,"Competence framework for remote MASS operators; addresses human takeover, handoff and situational awareness in safety-critical operations.",ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-87781-0_15,exclude,E6,No abstract provided; cannot assess.,ta-screen-v4,2026-12-16
+doi:10.18154/rwth-2026-10727,include,,Measurement technique for situation awareness during teleoperation; addresses SA assessment for remote control systems.,ta-screen-v4,2026-12-16
+doi:10.54941/ahfe1008286,include,,Human takeover of autonomous vehicles; remote operator situation awareness and workload.,ta-screen-v4,2026-12-16
+doi:10.1007/978-981-97-7139-4_94,exclude,E2,Abstract empty; cannot assess contribution.,ta-screen-v4,2026-12-16
+openalex:W7236923476,exclude,E1,Maritime cyber incident management and M-SOC coordination; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1016/j.apor.2025.104552,exclude,E1,"LiDAR detection/classification for ship awareness; single-agent perception, not multi-agent safety or runtime interception.",ta-screen-v4,2026-12-16
+doi:10.21125/inted.2024.2036,include,,Remote operator training for MASS; situational awareness and handoff from autonomous to human control.,ta-screen-v4,2026-12-16
+doi:10.2514/6.2026-0825,exclude,E1,"Satellite orbit determination and consensus; no runtime safety interception, multi-agent hazard detection, or human handoff.",ta-screen-v4,2026-12-16
+doi:10.1016/j.cej.2025.163749,exclude,E2,Abstract empty; cannot assess contribution.,ta-screen-v4,2026-12-16
+openalex:W7235826960,exclude,E1,"Space situational awareness, orbit prediction, collision avoidance maneuvers; single-satellite focus, not multi-agent or runtime interception.",ta-screen-v4,2026-12-16
+doi:10.48550/arxiv.2612.17955,include,,Expert takeover data for autonomous driving; learning from human interventions to improve closed-loop safety.,ta-screen-v4,2026-12-16
+doi:10.1115/omae2020-18281,exclude,E1,"Trajectory anomaly detection for maritime awareness; single-agent perception, not runtime interception or multi-agent hazard.",ta-screen-v4,2026-12-16
+doi:10.1145/3860640.3860652,include,,Ambient intent cues for human-automation interaction; handoff and situation awareness in shared autonomous systems.,ta-screen-v4,2026-12-16
+openalex:W7239267663,include,,Onshore operation centre and remote operators for autonomous vessels; situational awareness and human control.,ta-screen-v4,2026-12-16
+openalex:W2787041946,exclude,E1,"Vision-based situational awareness for USV collision avoidance; single-agent autonomous navigation, not runtime interception or multi-agent.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.20032505,include,,Automation-oversight trade-off; meaningful human control and human supervision in autonomous AI systems.,ta-screen-v4,2026-12-16
+openalex:W3183734634,exclude,E1,"Millimetre radar for firefighting situational awareness; single-agent perception, not autonomous systems or multi-agent safety.",ta-screen-v4,2026-12-16
+doi:10.1016/j.trf.2022.04.015,exclude,E2,Abstract empty; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.1007/978-981-16-2102-4_11,exclude,E2,Abstract empty; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.24406/publica-7973,include,,AI and AR interfaces for UAV control; operator situation awareness and contactless handoff.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-10150-1_4,exclude,E2,Abstract empty; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.2139/ssrn.7311919,exclude,E2,Abstract empty; cannot assess contribution.,ta-screen-v4,2026-12-16
+openalex:W2912952331,exclude,E1,"Brand trust and autonomous vehicle safety perceptions; consumer psychology, not runtime interception or multi-agent hazard.",ta-screen-v4,2026-12-16
+doi:10.2514/6.2025-4038,exclude,E1,"Space traffic management and situational awareness via transponder; infrastructure, not runtime interception or multi-agent safety.",ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-83512-4_2,exclude,E2,Abstract empty; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.7910/dvn/ewymye,include,,Hazard anticipation during takeover from automated driving; human re-engagement and situational awareness.,ta-screen-v4,2026-12-16
+openalex:W7236987280,include,,Maritime bridge officers' trust in automated/autonomous systems; human-automation interaction and safe autonomy.,ta-screen-v4,2026-12-16
+doi:10.1007/978-981-15-7675-1_6,exclude,E1,Power system control integration; no safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.25959/29368853,include,,Remote operator situation awareness for maritime autonomous surface ships; human takeover and handoff.,ta-screen-v4,2026-12-16
+doi:10.5703/1288284317573,include,,SAE Level 3 vehicle automation; driver takeover alerts and situation awareness in conditional automation.,ta-screen-v4,2026-12-16
+doi:10.68159/s039828529,exclude,E2,Theory-building model; no empirical study or formal result reported in abstract.,ta-screen-v4,2026-12-16
+doi:10.3390/systems14111483,include,,"Remote maritime operations; situation awareness, operator capability, automation levels for navigation safety.",ta-screen-v4,2026-12-16
+openalex:W7220280009,exclude,E1,VANET intrusion detection; cybersecurity focus without runtime safety interception or multi-agent collision/cascade hazards.,ta-screen-v4,2026-12-16
+openalex:W7222381661,exclude,E1,Cognitive workload assessment in VR/AR/teleoperation; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+openalex:W7224976353,include,,"Semi-autonomous telemanipulation; safety-aware assistance, dual-arm coordination, human takeover in constrained environments.",ta-screen-v4,2026-12-16
+doi:10.7302/3020,include,,"Haptic shared control for semi-autonomous vehicles; human-automation interaction, driver situation awareness, intervention.",ta-screen-v4,2026-12-16
+doi:10.32604/cmes.2026.081475,exclude,E1,Autonomous jumper-line detection for aerial lift positioning; single-agent perception task without runtime interception or multi-agent safety.,ta-screen-v4,2026-12-16
+openalex:W7235823362,include,,Eye tracking during takeover in conditionally automated driving and piloting; situation awareness and takeover performance.,ta-screen-v4,2026-12-16
+doi:10.5772/intechopen.1017809,include,,"AI in vessel traffic services; human-AI interaction, situation awareness, autonomous collision avoidance, regulatory readiness.",ta-screen-v4,2026-12-16
+openalex:W2625921720,include,,Safety supervisory control with runtime hazard monitoring and temporal logic for dynamic risk-informed interventions.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.17937435,exclude,E1,"Comprehensive AI review for autonomous vehicles; overview without specific method, formal result or empirical study.",ta-screen-v4,2026-12-16
+openalex:W2906369340,include,,"Risk analysis and modelling of autonomous marine systems; software failure modes, human operators, risk monitoring.",ta-screen-v4,2026-12-16
+doi:10.1049/sbra572e_ch9,exclude,E1,"Autonomous aircraft navigation; GNSS, AI, situational awareness without runtime safety interception or multi-agent hazards.",ta-screen-v4,2026-12-16
+openalex:W7220056613,exclude,E1,"Lethal autonomous weapons systems; policy and ethics without method, formal result or empirical study on safety mechanisms.",ta-screen-v4,2026-12-16
+doi:10.2139/ssrn.3757516,exclude,E6,Not retrievable; abstract missing.,ta-screen-v4,2026-12-16
+doi:10.1299/jsmermd.2015._2p1-p04_1,include,,"AR-based situational awareness support for unmanned construction; visual attention, collision avoidance, operator support.",ta-screen-v4,2026-12-16
+doi:10.21125/iceri.2026.0873,exclude,E1,Telesurgery educator training; human factors and adoption without runtime safety interception or multi-agent systems.,ta-screen-v4,2026-12-16
+openalex:W7236987810,include,,"Human-autonomy interface for autonomous ferries; remote operations, situation awareness, operator and passenger information needs.",ta-screen-v4,2026-12-16
+doi:10.1108/aisbe-04-2026-0012,include,,"Human-in-the-loop reinforcement learning for autonomous inspection; human override, takeover mechanism, safe collaboration.",ta-screen-v4,2026-12-16
+doi:10.1093/milmed/usae377,exclude,E1,Autonomous casualty care; medical automation without runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1049/sbra572e_ch11,exclude,E1,Autonomous land vehicle navigation; localization and GNSS integrity without runtime safety interception or multi-agent hazards.,ta-screen-v4,2026-12-16
+doi:10.46254/eu09.20260180,exclude,E1,Autonomous industrial inspection framework; single-agent perception and anomaly detection without runtime interception or multi-agent safety.,ta-screen-v4,2026-12-16
+doi:10.4324/9781003608394-21,exclude,E1,"Addresses psychology and adoption of autonomous vehicles, not runtime safety interception or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+doi:10.1061/9780784485262.098,include,,Rule-based safety system detects unsafe situations around heavy equipment; addresses hazard detection and operator alerting.,ta-screen-v4,2026-12-16
+doi:10.54941/ahfe100670,exclude,E2,"Describes design methodology for autonomous truck cab; proposes approach but reports no method, formal result or empirical study.",ta-screen-v4,2026-12-16
+openalex:W7236974447,include,,"Examines human lookout, autonomous collision avoidance, decision-making, trust and intervention in maritime B0 operations; qualitative empirical study.",ta-screen-v4,2026-12-16
+doi:10.2514/6.2025-2253,include,,Proposes methodology for workload classification to optimize function allocation in human-autonomy teaming; empirical study with 82% accuracy.,ta-screen-v4,2026-12-16
+openalex:W7213962396,exclude,E4,"Single-operator teleoperation study; no multi-agent, sequential, latency or handoff aspect beyond operator body tilt effects.",ta-screen-v4,2026-12-16
+openalex:W3017176648,exclude,E1,"Investigates trust and communication between SAV and passengers; no runtime safety interception, multi-agent hazard detection or handoff mechanism.",ta-screen-v4,2026-12-16
+doi:10.1016/b978-0-443-23606-8.00009-9,exclude,E6,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+openalex:W2420639197,include,,"Empirical study of driver responses to semi-autonomous vehicle system failures; addresses takeover, situational awareness and human intervention.",ta-screen-v4,2026-12-16
+doi:10.1109/tvt.2025.3546194,include,,CATS framework secures V2X communications for cooperative autonomous vehicles; addresses multi-agent safety in cooperative perception.,ta-screen-v4,2026-12-16
+openalex:W7236522593,include,,Empirical study evaluates mental fatigue impact on drone operator performance and safety behaviors in human-in-loop operations.,ta-screen-v4,2026-12-16
+doi:10.1007/978-981-95-0289-9_21,exclude,E6,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+openalex:W7113173690,exclude,E1,Reviews sensing systems for autonomous surface vessels; addresses environmental awareness but not runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1061/9780784486115.066,include,,Empirical study evaluates teleoperation performance under time delay and display quality; addresses operator situational awareness and control.,ta-screen-v4,2026-12-16
+doi:10.24868/11073,exclude,E1,Discusses recoverability of autonomous surface vessels post-damage; addresses vessel survivability but not runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+openalex:W7236917024,include,,"Mixed-methods empirical study of navigator responses to autonomous maritime systems; addresses situational awareness, decision-making and trust in safety-critical interactions.",ta-screen-v4,2026-12-16
+openalex:W7233639023,include,,Empirical study predicts driver takeover performance in level 3 automation using physiological sensing; addresses handoff and human intervention.,ta-screen-v4,2026-12-16
+openalex:W2590990269,include,,Driving simulator study of transfers of control between driver and highly automated vehicle; addresses takeover performance and trust development.,ta-screen-v4,2026-12-16
+doi:10.1016/j.trf.2026.103780,exclude,E6,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.3850/978-981-94-3281-3_esrel-sra-e2025-p4905-cd,include,,"Describes HMI design for remote operation of autonomous ferries; addresses human oversight, situational awareness and remote handoff.",ta-screen-v4,2026-12-16
+openalex:W7239446375,exclude,E1,"Investigates trust and reliance calibration in human-robot cooperation; no runtime safety interception, multi-agent hazard detection or handoff mechanism.",ta-screen-v4,2026-12-16
+openalex:W7220086770,exclude,E1,Examines vision-language models for autonomous navigation; addresses situational awareness but not runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-38614-4_17,exclude,E6,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.61009/sid.2026.1.09,include,,"Human-in-loop simulation study evaluates autonomous pushback operations; addresses operator workload, situational awareness and human-automation interaction.",ta-screen-v4,2026-12-16
+openalex:W7160365853,exclude,E1,Examines organizational supervision of autonomous AI systems; addresses governance but not runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1016/j.marpol.2022.105326,exclude,E1,Training for remote vessel operation; no safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.3850/978-981-94-3281-3_esrel-sra-e2025-p7137-cd,include,,Risk metrics for autonomous systems; addresses supervisory control and risk assessment integration.,ta-screen-v4,2026-12-16
+openalex:W7239311892,include,,Formal observability/controllability criteria for safe autonomous ship navigation; addresses control transfer and fallback.,ta-screen-v4,2026-12-16
+openalex:W3096194740,include,,MPC-based runtime safety interception for teleoperated vehicle; addresses collision avoidance and human override authority.,ta-screen-v4,2026-12-16
+doi:10.17605/osf.io/74uz6,include,,Human takeover and situation awareness in autonomous driving; tests intervention timing and trust calibration.,ta-screen-v4,2026-12-16
+doi:10.4018/979-8-2600-1935-1.ch001,exclude,E1,XR explainability for maintenance; no runtime safety interception or multi-agent hazard aspect.,ta-screen-v4,2026-12-16
+doi:10.3390/diagnostics16244202,include,,"Levels of autonomous pathology framework; addresses human takeover, agent authority, and clinical intervention.",ta-screen-v4,2026-12-16
+openalex:W7112217838,include,,"System safety analysis for autonomous USVs; addresses human control retention, supervisory control, and firing authority.",ta-screen-v4,2026-12-16
+doi:10.1117/12.2585809,include,,TReVe coordination system for autonomous agents; addresses veto and refrain mechanisms in multi-agent teams.,ta-screen-v4,2026-12-16
+doi:10.3850/esrel2026061419_esrel26-p27875-cd,include,,"HRA for autonomous SMR control; addresses human intervention, situational awareness, and control transitions.",ta-screen-v4,2026-12-16
+doi:10.60687/2026-0119,exclude,E1,"Dual video streaming for UAV; no safety interception, hazard detection, or latency-critical safety decision aspect.",ta-screen-v4,2026-12-16
+openalex:W3082558353,include,,Alert design for driver takeover in autonomous vehicles; addresses intervention timing and situational awareness.,ta-screen-v4,2026-12-16
+doi:10.1016/j.ergon.2025.103780,exclude,E6,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-27317-8_17,exclude,E6,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.18046445,exclude,E1,"LLM architecture proposal; no connection to autonomous systems safety, multi-agent hazards, or runtime interception.",ta-screen-v4,2026-12-16
+doi:10.25394/pgs.30827528,include,,Human-autonomy teaming in autonomous driving; addresses collaborative decision-making and control delegation.,ta-screen-v4,2026-12-16
+doi:10.21872/annual2026_16989,include,,Context-aware communication for control delegation in semi-autonomous driving; addresses mode transitions and trust.,ta-screen-v4,2026-12-16
+openalex:W7247344410,exclude,E1,Liability and traffic management for autonomous vehicles; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+openalex:W7164263425,exclude,E1,"Navigation interface design and spatial perception; no safety interception, hazard detection, or control authority aspect.",ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-06364-9_11,exclude,E6,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.1016/j.inffus.2024.102399,exclude,E6,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+openalex:W7242553978,include,,Behavioral and technical skills for autonomous shipping operators; addresses situational awareness and automation fault diagnosis.,ta-screen-v4,2026-12-16
+doi:10.20944/preprints202603.1507.v5,exclude,E1,Governance and supervision paradox for generative AI; no runtime safety interception or multi-agent autonomous systems focus.,ta-screen-v4,2026-12-16
+doi:10.1016/j.trpro.2026.12.060,include,,"Human-system risks in remote operations for MASS; addresses situational awareness, intervention, and operator competencies.",ta-screen-v4,2026-12-16
+doi:10.1016/j.multra.2025.100266,include,,DrivNet adaptive driving behavior prediction; addresses situational awareness and safety decision-making in autonomous vehicles.,ta-screen-v4,2026-12-16
+doi:10.3389/fmars.2025.1601515,include,,STPA risk analysis for MASS degraded states; identifies hazards and safety constraints for autonomous maritime systems.,ta-screen-v4,2026-12-16
+doi:10.18130/mtvr-9e03,include,,Reinforcement learning for autonomous winter road maintenance with human-in-the-loop; addresses runtime decision-making and human feedback integration.,ta-screen-v4,2026-12-16
+doi:10.3850/978-981-94-3281-3_esrel-sra-e2025-p0373-cd,include,,HRM framework for autonomous ship resilience; emphasizes human operator role in detecting and responding to emerging safety issues.,ta-screen-v4,2026-12-16
+doi:10.2139/ssrn.6543563,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.1093/ajcl/avag034,exclude,E1,"Legal analysis of autonomous ships; no method, system, formal result or empirical study on safety mechanisms.",ta-screen-v4,2026-12-16
+doi:10.3389/fpsyg.2026.1843708,exclude,E3,Editorial/research topic overview; not a primary empirical or methodological contribution.,ta-screen-v4,2026-12-16
+doi:10.17402/653,include,,Comparative risk analysis of MASS autonomy levels using HAZID and FTA; identifies emerging risks and control measures.,ta-screen-v4,2026-12-16
+doi:10.58532/nbennurftis2b1p4c1,exclude,E1,"Cybersecurity framework; no multi-agent safety interception, hazard detection, or autonomous system runtime safety aspect.",ta-screen-v4,2026-12-16
+doi:10.14695/kjsos.2024.27.4.93,include,,Predicts driver readiness for takeover in conditional autonomous driving; addresses human takeover and situational awareness.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-61047-9_18,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.21070438,exclude,E1,"Cybersecurity threat intelligence dashboard; no multi-agent safety, runtime interception, or autonomous system safety focus.",ta-screen-v4,2026-12-16
+doi:10.4236/ojsst.2023.133006,exclude,E1,"Safety framework for LiDAR/non-LiDAR perception; no runtime interception, deferral, or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+doi:10.4018/979-8-3373-7852-7.ch007,exclude,E1,Cybersecurity defense framework; not addressing autonomous system runtime safety or multi-agent hazards.,ta-screen-v4,2026-12-16
+doi:10.3850/978-981-18-2016-8_513-cd,include,,"Land-based supervision of autonomous ships; addresses situational awareness, human handoff, and operational safety challenges.",ta-screen-v4,2026-12-16
+openalex:W7242662677,include,,Adversarial attacks and defenses in cooperative perception; addresses multi-agent safety and trustworthiness in collaborative autonomous systems.,ta-screen-v4,2026-12-16
+doi:10.1016/j.epsr.2022.108076,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.5139/jksas.2023.51.10.735,exclude,E4,"Workload reduction for manned-unmanned teaming; single-pilot interface, not multi-agent safety interception or hazard detection.",ta-screen-v4,2026-12-16
+doi:10.51400/2709-6998.2773,include,,Performance feedback effects on remote operator competencies for MASS; addresses human takeover and situational awareness in remote navigation.,ta-screen-v4,2026-12-16
+doi:10.1109/aibthings71029.2026.11771480,include,,"Runtime governance framework for autonomous multi-agent AI; addresses policy enforcement, attestation, and control at execution time.",ta-screen-v4,2026-12-16
+doi:10.2139/ssrn.7038319,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.1145/3862848,exclude,E1,"DNN task scheduling for collaborative autonomous vehicles; addresses computation offloading, not runtime safety interception or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+doi:10.2139/ssrn.6468275,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.19476869,include,,"Ambiguity collapse in autonomous vehicles; addresses interpretive sovereignty, human authority preservation, and runtime safety deferral mechanisms.",ta-screen-v4,2026-12-16
+openalex:W7216323763,exclude,E1,"AI-driven anomaly detection in IT/OT infrastructure; cybersecurity focus, not autonomous system runtime safety or multi-agent hazards.",ta-screen-v4,2026-12-16
+doi:10.1177/09544070261497283,include,,"Remote driving control with human-machine collaboration and latency compensation; addresses human takeover, shared control, and runtime safety.",ta-screen-v4,2026-12-16
+doi:10.54878/nayhcm26,include,,"Addresses human decision authority, automation bias, and handoff in high-speed multi-agent operations (drones, swarms).",ta-screen-v4,2026-12-16
+openalex:W3173005725,exclude,E1,"Visual anticipation and mental models; no runtime safety interception, deferral, or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+doi:10.64403/7hhc7d37,exclude,E1,"Governance and policy analysis; no method, system, formal result or empirical study of safety mechanisms.",ta-screen-v4,2026-12-16
+doi:10.1007/978-981-95-5740-0_2,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-00639-4_14,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.1115/1.0000462v,include,,"Nearly autonomous management system with human-automation collaboration, digital twins, and operator recommendations for reactor safety.",ta-screen-v4,2026-12-16
+openalex:W3206487778,include,,"Smart infrastructure information, out-of-view visualization, and explanations for autonomous vehicle takeover and situational awareness.",ta-screen-v4,2026-12-16
+openalex:W7130256451,exclude,E1,"Cybersecurity intrusion detection; no multi-agent safety, runtime interception, or autonomous system deferral.",ta-screen-v4,2026-12-16
+doi:10.1109/jiot.2026.3749340,exclude,E1,VANET data sharing and cryptography; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.3233/faia220214,include,,"Human-agent team dynamics, trust, and situational awareness in autonomous drone threat-detection task.",ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-00777-3_9,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.1016/j.apor.2026.105256,include,,"Shore-based VTS framework for MASS decision support, situational awareness, and autonomous navigation system requirements.",ta-screen-v4,2026-12-16
+openalex:W2278205944,include,,"Collision awareness system for UAS with conflict prediction, operator situational awareness, and airspace violation detection.",ta-screen-v4,2026-12-16
+doi:10.37547/tajet/volume08issue12-04,include,,"Multi-agent platform for autonomous incident detection, emergency response coordination, and situational awareness.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.17637200,exclude,E1,"Investment risk analysis and regulatory disclosure; no method, system or empirical study of safety mechanisms.",ta-screen-v4,2026-12-16
+doi:10.48047/resmil.13.4.2023.508,include,,"Unified safety model for Level 2+/3 autonomous driving with predictive decision-making, risk assessment, and control supervision.",ta-screen-v4,2026-12-16
+doi:10.37099/mtu.dc.etdr/1678,include,,Explainable AI for autonomous driving situational awareness and user understanding of system behavior during anomalies.,ta-screen-v4,2026-12-16
+doi:10.1016/j.trf.2026.103781,include,,Technology-mediated mentorship and AI avatar accompaniment for novice driver guidance and stress reduction.,ta-screen-v4,2026-12-16
+doi:10.1109/icicis70832.2026.11780803,include,,"Real-time threat detection, geolocation, and reactive alerting for autonomous UAV with latency characterization.",ta-screen-v4,2026-12-16
+doi:10.1115/1.0000482v,include,,"Data-driven digital twins for nearly autonomous reactor management with diagnosis, prognosis, and operator recommendations.",ta-screen-v4,2026-12-16
+doi:10.1201/9781003663461-9,include,,"Deep reinforcement learning for autonomous combat UAV navigation, target engagement, and collision avoidance.",ta-screen-v4,2026-12-16
+doi:10.2139/ssrn.7771180,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.2139/ssrn.6679959,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.14293/pr2199.004356.v1,include,,"Edge computing, vision-language models, and social intelligence for autonomous UAV disaster response and situational awareness.",ta-screen-v4,2026-12-16
+doi:10.2139/ssrn.5926582,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.25394/pgs.32604774,include,,"Pedestrian intent prediction, human-like decision evaluation, passenger-centric explanations for autonomous vehicles.",ta-screen-v4,2026-12-16
+openalex:W2411058684,exclude,E1,UAV control interface design; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.2139/ssrn.6033194,exclude,E2,Abstract missing; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.25675/3.027254,include,,"SDV safety expectations, blame assignment, takeover requests, failsafe behavior evaluation.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.17637202,include,,"Remote assistance economics, intervention frequency thresholds, safety-critical takeover analysis for autonomous vehicles.",ta-screen-v4,2026-12-16
+doi:10.11648/j.ajcst.20250801.11,exclude,E1,Cybersecurity for space missions; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.2139/ssrn.7346101,exclude,E2,Abstract missing; cannot assess contribution.,ta-screen-v4,2026-12-16
+openalex:W7239243208,include,,"Human-automation teaming, remote operation of unmanned ships, automation surprise and out-of-loop syndrome.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.18452355,exclude,E1,"Military command architecture; no runtime safety interception, multi-agent hazard detection, or human handoff mechanism.",ta-screen-v4,2026-12-16
+openalex:W7236934768,include,,"Online risk modeling for autonomous surface vessels, supervisory risk control, risk-aware decision-making.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.24207094,exclude,E1,IoBT cybersecurity architecture; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-030-78124-8_4,exclude,E2,Abstract missing; cannot assess contribution.,ta-screen-v4,2026-12-16
+openalex:W7246000344,exclude,E2,"Abstract only lists assessment objectives; no method, result or empirical study reported.",ta-screen-v4,2026-12-16
+doi:10.63313/epp.9063,exclude,E1,Time banking governance in China; off-topic for autonomous systems safety.,ta-screen-v4,2026-12-16
+doi:10.1016/j.automatica.2019.04.033,exclude,E2,Abstract missing; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.1016/b978-0-44-330044-8.00025-7,exclude,E2,Abstract missing; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.3233/nicsp260009,include,,"Remote monitoring of MASS, ship-to-shore communication, situational awareness for autonomous surface vessels.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.22723655,exclude,E1,SOC cybersecurity and threat intelligence; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+openalex:W7208262155,include,,Real-time monitoring layer for autonomous mobile robots in warehouse; operator situational awareness.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.20806403,exclude,E1,Port logistics with digital twins and UAVs; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.21872/annual2026_15281,include,,"Human-humanoid collaboration, trust calibration, ergonomic risk, situational awareness in industrial systems.",ta-screen-v4,2026-12-16
+openalex:W7164465654,include,,"Mixed reality teleoperation for ROVs, operator situational awareness, immersive human-robot interaction.",ta-screen-v4,2026-12-16
+doi:10.1117/12.3069506,include,,"Multi-robot security setup, operator situational awareness, shared environment representation, task coordination.",ta-screen-v4,2026-12-16
+doi:10.25919/3t58-nn35,include,,Multimodal dataset for human situational awareness gaps in human-robot teaming search-and-rescue missions.,ta-screen-v4,2026-12-16
+openalex:W7204406025,include,,"Tele-operated assistive robots, sensory feedback, human-in-the-loop safety, operator performance and situational awareness.",ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-97769-5_4,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+openalex:W7166963257,include,,Human-in-the-loop safety platform with runtime operator verification of autonomous robot decisions.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.7304103,exclude,E1,Cobot workplace integration; no runtime safety interception or multi-agent hazard focus.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-06713-5_15,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.1201/9781003434436-6,include,,"Telerobotics with human takeover, situational awareness, and remote safety-critical operations.",ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-68574-3_17,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+openalex:W3160379559,include,,Human takeover and situational awareness for autonomous search-rescue robot with communication constraints.,ta-screen-v4,2026-12-16
+openalex:W3118330841,exclude,E1,Co-robot training interface; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-14950-3_26,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.2530448,exclude,E1,Tesla Autopilot statistics; no runtime safety mechanism or multi-agent safety evaluation.,ta-screen-v4,2026-12-16
+openalex:W3204157672,exclude,E1,Warehouse human-robot interaction gamification; no runtime safety interception or multi-agent hazard.,ta-screen-v4,2026-12-16
+doi:10.13140/rg.2.2.17399.88489,include,,Immersive telerobotics with stereoscopic vision enhancing operator situational awareness and control.,ta-screen-v4,2026-12-16
+doi:10.1002/9781394470143.ch2,exclude,E1,Human factors in HRI; no runtime safety mechanism or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+openalex:W7220826916,exclude,E1,Trust calibration in human-AI; no runtime safety interception or multi-agent hazard focus.,ta-screen-v4,2026-12-16
+doi:10.22260/isarc2020/0108,include,,3D workspace modeling for teleoperated excavators enhancing operator situational awareness and control.,ta-screen-v4,2026-12-16
+openalex:W7134021851,include,,Teleoperation with haptic feedback and adaptive policy switching for dexterous manipulation safety.,ta-screen-v4,2026-12-16
+doi:10.18522/2311-3103-2024-1-213-225,include,,Autonomous UAV/UGV navigation with real-time safety trajectory planning and operator situational awareness.,ta-screen-v4,2026-12-16
+doi:10.1016/j.autcon.2021.103893,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-10776-4_71,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-030-84756-2_22,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-39402-6_52,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.1061/9780784485262.010,include,,Time-delayed teleoperation study measuring situational awareness and task load in construction.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-05008-3_48,exclude,E2,No abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.24084/repqj08.309,include,,ROV assistive visualization and control tools enhancing operator situational awareness in ocean operations.,ta-screen-v4,2026-12-16
+doi:10.20944/preprints202609.1299.v1,include,,Adversary-aware autonomous navigation with sensor integrity layer for contested ISR reconnaissance.,ta-screen-v4,2026-12-16
+doi:10.48550/arxiv.2611.26239,include,,Runtime safety interception: policy stops prohibited tasks mid-execution via fallback actions.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-11814-1_15,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+openalex:W7239459742,include,,Human takeover and supervisory role in automated systems; on-the-loop monitoring.,ta-screen-v4,2026-12-16
+doi:10.1109/lra.2026.3761663,include,,Runtime intervention: selective control transfer between policy and operator during deployment.,ta-screen-v4,2026-12-16
+doi:10.2139/ssrn.5317176,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+openalex:W7221412845,include,,Human teleoperation with assisted navigation and situational awareness for unknown environments.,ta-screen-v4,2026-12-16
+doi:10.1109/ismsit70758.2026.11807571,include,,Real-time proximity alerts and situational awareness for teleoperated ground robots.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.20352860,exclude,E2,"Roadmap and framework overview; no specific method, system or empirical study reported.",ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-60107-1_7,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+doi:10.26153/tsw/2905,include,,Haptic feedback for teleoperated industrial manipulators; operator situational awareness.,ta-screen-v4,2026-12-16
+doi:10.3233/faia251453,include,,Anomaly detection for autonomous systems in hazardous environments; situational awareness.,ta-screen-v4,2026-12-16
+doi:10.2172/1960418,exclude,E1,Cybersecurity threat detection in power grids; no multi-agent safety or runtime interception.,ta-screen-v4,2026-12-16
+doi:10.2172/1616233,exclude,E1,Teleoperated rescue robot description; no runtime safety interception or multi-agent aspect.,ta-screen-v4,2026-12-16
+doi:10.2139/ssrn.7288898,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+doi:10.1681/asn.2021091235,exclude,E1,Surgical team non-technical skills; not about autonomous systems or safety interception.,ta-screen-v4,2026-12-16
+openalex:W7131337768,include,,AI-enabled situational awareness for rover operators; terrain classification for safe path planning.,ta-screen-v4,2026-12-16
+openalex:W7220037299,exclude,E1,AI in minimally invasive surgery; no multi-agent systems or runtime safety interception.,ta-screen-v4,2026-12-16
+doi:10.2139/ssrn.6699218,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+doi:10.1109/tii.2026.3745156,include,,Haptic attention assistance for human–robot collaboration; operator situational awareness and safety.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-09245-9_12,exclude,E1,Pedagogical use of adversarial chatbots; not about autonomous systems or safety mechanisms.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-14058-6_25,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+openalex:W7217480131,exclude,E1,Cognitive load in augmented manufacturing; no runtime safety interception or multi-agent systems.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-73350-5_5,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+openalex:W7212337525,include,,Integrated safety-security framework for remote-controlled maritime vessels; cyber-threat mitigation for safe operation.,ta-screen-v4,2026-12-16
+doi:10.1007/978-981-96-8901-9_27,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+doi:10.1016/j.future.2026.108476,exclude,E1,"XR and digital twins for industry; no safety interception, multi-agent hazard detection, or human oversight mechanism.",ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-61050-9_24-1,exclude,E3,"Chapter on task allocation in human-AI teams; a review/overview of principles and frameworks, not a method or empirical study.",ta-screen-v4,2026-12-16
+doi:10.1201/9781003666400-4,exclude,E3,"Historical and theoretical foundations chapter; a review of automation theory and supervisory control, not a novel method or empirical contribution.",ta-screen-v4,2026-12-16
+doi:10.18429/jacow-icalepcs2025-thpd019,exclude,E1,"SCADA alarm management system; operator alerting but no runtime safety interception, multi-agent hazard detection, or human handoff mechanism.",ta-screen-v4,2026-12-16
+doi:10.24384/wq6w-t322,include,,Edge processing for remote vehicle operation with latency constraints and human situational awareness; addresses (d) and (e).,ta-screen-v4,2026-12-16
+doi:10.29007/vxw3,include,,Survey on automation bias and cognitive complacency in Construction 4.0; empirical study of human oversight and accountability under digital transformation.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.18624566,include,,Supervisory Coherence Model for human-agent collaboration; framework and design primitives for runtime supervision and human oversight of agentic systems.,ta-screen-v4,2026-12-16
+doi:10.1201/9781315557380-3,exclude,E3,"Theoretical foundations chapter on automation and supervisory control; a review of historical perspectives and frameworks, not a novel method or study.",ta-screen-v4,2026-12-16
+openalex:W7220079781,exclude,E1,HMI design for SCADA systems; operator interface and alarm management but no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1016/j.ergon.2026.104088,exclude,E2,Title only; no abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.3389/fsci.2026.1868404,exclude,E1,"Surgical AI and expertise; discusses automation bias and innovation but not runtime safety interception, multi-agent systems, or human handoff mechanisms.",ta-screen-v4,2026-12-16
+openalex:W7135588022,include,,"Ground Control Automation system for drone inspection; runtime hazard-aware planning, pilot engagement, formal safety analysis, and human-machine task allocation.",ta-screen-v4,2026-12-16
+doi:10.20944/preprints202610.2560.v1,include,,"Medical embodied AI with safety monitoring, task-bounded framework, clinician takeover, and verifiable safety mechanisms; addresses runtime monitoring and human oversight.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.19009100,include,,Human oversight architecture for automated systems; decision framework preserving human authority with AI assistance and operator override capability.,ta-screen-v4,2026-12-16
+doi:10.54606/rs.v34i1.175,include,,"Human-machine collaboration in military operations; addresses autonomy allocation, trust calibration, situational awareness, meaningful human control, and accountability.",ta-screen-v4,2026-12-16
+openalex:W3184232890,exclude,E2,"Position paper identifying human factors issues in UAM; a call for research, not a method, system, or empirical study.",ta-screen-v4,2026-12-16
+doi:10.1201/9781003050841-4,include,,Survey and focus groups on autonomous vehicle handover and takeover; empirical study of driver control transitions and safety-critical human oversight.,ta-screen-v4,2026-12-16
+doi:10.48693/817,exclude,E1,"Overview of AI and machine evolution; discusses autonomy and human oversight concerns but not a method, system, or empirical study of safety mechanisms.",ta-screen-v4,2026-12-16
+doi:10.1201/9781003688549-8,include,,"Connected Vehicle Platform testing with automated ambulance dispatch; human factors analysis of operator workload, situational awareness, and supervisor role.",ta-screen-v4,2026-12-16
+doi:10.1201/9781003741824-7,include,,"Human-centred design for autonomous ferry remote operation; iterative HMI design, CRIOP evaluation, meaningful human control, and emergency response mechanisms.",ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-22937-3_13,exclude,E2,Title only; no abstract provided; cannot assess contribution.,ta-screen-v4,2026-12-16
+doi:10.1201/9780429329401-9,exclude,E1,"V2X data offloading for ITS; communication and resource scheduling, not runtime safety interception or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+openalex:W7236988973,include,,Qualitative study on remote control and autonomous construction machinery safety; empirical analysis of operator situational awareness and safety barriers.,ta-screen-v4,2026-12-16
+doi:10.2514/6.2015-4448,include,,"AMO EXPRESS autonomous command and control experiment; crew autonomy, procedure automation, operator situational awareness, and ground-crew handoff.",ta-screen-v4,2026-12-16
+doi:10.1201/9788743809128-16,exclude,E1,"Cybersecurity modernization strategies; SDN, SDP, and network perimeter security, not runtime safety interception or multi-agent autonomous system safety.",ta-screen-v4,2026-12-16
+doi:10.3850/978-981-94-3281-3_esrel-sra-e2025-p3513-cd,include,,Remote operations centre design for autonomous ferries; human takeover and situational awareness.,ta-screen-v4,2026-12-16
+doi:10.1109/space70111.2026.11742046,exclude,E1,Spacecraft visualization for rendezvous/docking; no safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.2139/ssrn.6503239,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.21866417,exclude,E1,Open complex systems theory; no runtime safety interception or multi-agent safety focus.,ta-screen-v4,2026-12-16
+doi:10.1201/9781315595825,exclude,E3,Survey/tutorial on command and control; review of human factors research.,ta-screen-v4,2026-12-16
+openalex:W7134104566,include,,Level of automation preferences in HR decision support; human-AI teaming and override capability.,ta-screen-v4,2026-12-16
+doi:10.30844/wgab_2022_6,include,,Human autonomy teaming in hybrid cyber-physical production systems; work allocation and situational awareness.,ta-screen-v4,2026-12-16
+doi:10.1201/9781003741824-11,include,,Remote operations centre design for unmanned ships; human factors and safety by design.,ta-screen-v4,2026-12-16
+doi:10.1109/icsid69485.2026.11779116,include,,Generative AI agents for UAV teleoperation; supervisory control and situational awareness.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.23160215,include,,AI decision support in air traffic control; advisory and execution modes with override capability.,ta-screen-v4,2026-12-16
+doi:10.48610/6c08b1b,include,,Survey on automation effects on situational awareness and team communication in mining.,ta-screen-v4,2026-12-16
+doi:10.20635/0002000360,exclude,E1,LLM-based group discussion support; no safety interception or multi-agent safety aspect.,ta-screen-v4,2026-12-16
+doi:10.1016/j.eng.2026.06.007,exclude,E1,AI for power systems; no runtime safety interception or multi-agent hazard detection focus.,ta-screen-v4,2026-12-16
+openalex:W7128278940,include,,Remote pilot competencies and UAS swarm operations; situational awareness and automation trust.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.18779308,exclude,E1,AI in aviation and pilot operations; no runtime safety interception or multi-agent safety focus.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-27481-7_2,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+doi:10.2172/3399531,exclude,E1,Grid topology discovery algorithm; no runtime safety interception or multi-agent safety focus.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-36098-4_23,include,,AI perception system for remote inland vessel operation; situational awareness and semi-autonomous navigation.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-18786-4_3,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-88974-5_66,include,,Safety requirements elicitation for AI in autonomous trains; perception and situational awareness.,ta-screen-v4,2026-12-16
+doi:10.4018/979-8-3693-0774-8.ch015,exclude,E1,AI drones in smart cities; no runtime safety interception or multi-agent safety focus.,ta-screen-v4,2026-12-16
+doi:10.3389/forgp.2026.2017306,exclude,E2,"Editorial on human-technology interaction; position and overview, no empirical study or method.",ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-31268-7_2,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+doi:10.4324/9781003586883,exclude,E3,Book on human factors in remote ship operations; tutorial/overview for maritime professionals.,ta-screen-v4,2026-12-16
+doi:10.1201/9781042009169-1,exclude,E3,Chapter on UAS safety fundamentals and regulations; tutorial on human factors and training.,ta-screen-v4,2026-12-16
+openalex:W7245315212,exclude,E1,Drone detection system; no runtime safety interception or multi-agent hazard focus.,ta-screen-v4,2026-12-16
+doi:10.1016/j.ijepes.2026.111869,exclude,E1,Power system cybersecurity; not multi-agent safety or runtime interception.,ta-screen-v4,2026-12-16
+doi:10.3233/faia260963,exclude,E1,SCADA predictive maintenance; not runtime safety interception or multi-agent hazard.,ta-screen-v4,2026-12-16
+doi:10.11575/prism/31012,exclude,E1,Human-UAV interface design; no runtime safety interception or multi-agent hazard.,ta-screen-v4,2026-12-16
+doi:10.15368/theses.2020.14,include,,Remote UAS operation with human intervention capability; addresses (e) handoff.,ta-screen-v4,2026-12-16
+openalex:W7117401193,include,,"Collision avoidance, control, remote autonomy for UAS; addresses (a) and (c).",ta-screen-v4,2026-12-16
+openalex:W7245199229,exclude,E1,Maritime AR/sensor integration; no runtime safety interception or multi-agent hazard.,ta-screen-v4,2026-12-16
+openalex:W7245193033,exclude,E1,Maritime AR/sensor integration; no runtime safety interception or multi-agent hazard.,ta-screen-v4,2026-12-16
+openalex:W7239055711,exclude,E1,UGV/UAV demonstration; no runtime safety interception or multi-agent hazard focus.,ta-screen-v4,2026-12-16
+doi:10.22491/imecta.10838.pt,exclude,E1,Multi-UAV control interface; no runtime safety interception or multi-agent hazard.,ta-screen-v4,2026-12-16
+doi:10.13140/rg.2.2.19046.09287,exclude,E1,Smart grid edge sensing; not multi-agent safety or runtime interception.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-85578-8_32,exclude,E1,Traffic management system; no runtime safety interception or multi-agent hazard.,ta-screen-v4,2026-12-16
+doi:10.1016/b978-0-443-30285-5.00014-x,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+doi:10.58532/nbennur3409c11,exclude,E1,Electrical infrastructure cybersecurity; not runtime safety interception or multi-agent.,ta-screen-v4,2026-12-16
+openalex:W7223430277,exclude,E1,Pilot-ATC communication device; no runtime safety interception or multi-agent hazard.,ta-screen-v4,2026-12-16
+openalex:W7236945281,exclude,E2,Qualitative study of human factors in remote maritime operations; no method or empirical safety metric.,ta-screen-v4,2026-12-16
+doi:10.14393/ufu.te.2021.198,exclude,E1,Remote substation inspection with VR; no runtime safety interception or multi-agent hazard.,ta-screen-v4,2026-12-16
+doi:10.1016/j.procs.2026.10.052,include,,Human-in-the-loop agentic AI; addresses (e) human takeover and deferral.,ta-screen-v4,2026-12-16
+doi:10.34133/space.0758,exclude,E1,Remote sensing image classification; no runtime safety interception or multi-agent hazard.,ta-screen-v4,2026-12-16
+openalex:W7242671782,exclude,E1,"Exoskeleton load-carrying control; single-agent, no multi-agent or safety interception.",ta-screen-v4,2026-12-16
+doi:10.4324/9780429042607-2,exclude,E1,Historical political analysis; completely off-topic.,ta-screen-v4,2026-12-16
+doi:10.5772/intechopen.1015696,exclude,E2,"Educational framework for AI-driven clinical care; position/vision, no empirical study.",ta-screen-v4,2026-12-16
+doi:10.13164/si.2022.3.15,include,,Hazard analysis of remote vehicle teleoperation; addresses (e) remote handoff.,ta-screen-v4,2026-12-16
+doi:10.2139/ssrn.6827662,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+openalex:W7134145212,include,,Human-AI handshake for distributed perception in search/rescue; addresses (e) human-in-the-loop.,ta-screen-v4,2026-12-16
+openalex:W7225031627,exclude,E1,"AUV survey summarization; no runtime safety interception, multi-agent hazard, or handoff mechanism.",ta-screen-v4,2026-12-16
+doi:10.36227/techrxiv.174285376.63732248/v1,exclude,E1,Power grid fault detection; federated learning for control but no runtime safety interception or multi-agent safety primacy.,ta-screen-v4,2026-12-16
+doi:10.1016/j.ress.2025.111436,exclude,E6,No abstract provided; cannot screen.,ta-screen-v4,2026-12-16
+doi:10.4324/9781315208138-10,exclude,E3,"Book chapter on ISR and military intelligence; survey/overview, not a method or empirical study.",ta-screen-v4,2026-12-16
+openalex:W7233662357,include,,MIRV deployment for ADS situational awareness and emergency response; addresses human takeover and safety interaction scenarios.,ta-screen-v4,2026-12-16
+doi:10.14293/pr2199.002640.v1,exclude,E2,"Reskilling framework for human-AI collaboration; proposes competencies and training but no method, system, or empirical study reported.",ta-screen-v4,2026-12-16
+doi:10.19693/j.issn.1673-3185.04818,include,,"Human-machine shared navigation control for ships; addresses dynamic authority allocation, fault-tolerant safety, and handoff mechanisms.",ta-screen-v4,2026-12-16
+openalex:W2758970634,exclude,E1,Spacecraft relative motion control; optimization-based guidance but no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+openalex:W2189781572,include,,"Autonomous command and control on ISS; demonstrates crew autonomy, fault detection/recovery, and human-automation balance for safety-critical tasks.",ta-screen-v4,2026-12-16
+doi:10.1201/9781003655923-7,include,,"Human-agent teaming testbed with situational awareness metrics, leadership dynamics, and C2 communication under uncertainty.",ta-screen-v4,2026-12-16
+doi:10.1002/9781394388639,exclude,E1,"Video surveillance anomaly detection; no runtime safety interception, multi-agent coordination, or handoff to human operator.",ta-screen-v4,2026-12-16
+doi:10.2991/978-94-6239-723-1_2,exclude,E1,Road accident prediction via ML; situational awareness for ITS but no runtime safety interception or multi-agent safety primacy.,ta-screen-v4,2026-12-16
+doi:10.1002/9781394334599.ch2,exclude,E3,"Book chapter on ML/AI in power systems; survey of applications, not a novel method or empirical study.",ta-screen-v4,2026-12-16
+doi:10.62763/ef/1.2026.08,exclude,E3,"Systematic review of agentic AI in finance; survey of literature, not a primary research method or empirical study.",ta-screen-v4,2026-12-16
+doi:10.1016/j.procs.2026.02.265,exclude,E1,UAV surveillance with deep learning; object detection and thermal imaging but no runtime safety interception or multi-agent coordination.,ta-screen-v4,2026-12-16
+doi:10.21428/d82e957c.2ae359db,include,,Autonomous train route identification with real-time decision-making; addresses local situational awareness and autonomous perception for safety-critical rail operations.,ta-screen-v4,2026-12-16
+openalex:W7242559755,include,,"Teleoperated driving with latency compensation; addresses remote intervention, human takeover, and visual feedback for Level 3-4 AV safety.",ta-screen-v4,2026-12-16
+doi:10.1109/tii.2026.3737176,include,,Vision-language-action driving with future prediction and situational reasoning; closed-loop planning with hazard awareness for autonomous driving.,ta-screen-v4,2026-12-16
+openalex:W3185185734,exclude,E2,Master thesis on HMI for autonomous driving; design proposal and user testing but no novel method or quantitative safety evaluation reported.,ta-screen-v4,2026-12-16
+doi:10.23919/ccictcps00010.2026.00030,exclude,E1,AGI-based drone control for defense; autonomous navigation and obstacle avoidance but no runtime safety interception or multi-agent coordination.,ta-screen-v4,2026-12-16
+openalex:W7217448352,exclude,E1,IIoT threat detection framework; anomaly detection in industrial logs but no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+openalex:W7225527348,include,,Baggage truck perception framework with driver-assistance and proximity alerts; addresses situational awareness and safety without full automation.,ta-screen-v4,2026-12-16
+doi:10.1016/j.asr.2021.04.042,exclude,E6,No abstract provided; cannot screen.,ta-screen-v4,2026-12-16
+doi:10.3744/snak.2026.63.2.101,include,,AtoN classification for MASS using VLM; supports maritime situational awareness and watch-keeping for autonomous surface ships.,ta-screen-v4,2026-12-16
+doi:10.54606/rs.v31i1.100,exclude,E3,"Review of emerging technologies in military operations; survey of challenges and opportunities, not a primary research method or empirical study.",ta-screen-v4,2026-12-16
+doi:10.1097/nmg.0000000000000365,exclude,E1,"Position piece on AI leadership in healthcare; no safety interception, monitoring, or multi-agent system.",ta-screen-v4,2026-12-16
+doi:10.24868/10729,include,,Cyber-attack on ship collision avoidance; runtime safety interception of autonomous navigation system.,ta-screen-v4,2026-12-16
+doi:10.1109/tiv.2026.3756941,include,,Shared autonomy with human takeover; deferral and control transfer in vehicle systems.,ta-screen-v4,2026-12-16
+openalex:W2894929259,exclude,E1,Object detection for ASV; no runtime safety interception or multi-agent collision avoidance mechanism.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.22124958,exclude,E3,Survey of WSN border surveillance architectures; no novel method or empirical study reported.,ta-screen-v4,2026-12-16
+doi:10.1201/9781003631521-7,exclude,E1,Blockchain for space cybersecurity; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+openalex:W2910194509,exclude,E1,"Augmented reality for medical ultrasound guidance; single-agent human-machine interface, not multi-agent safety.",ta-screen-v4,2026-12-16
+doi:10.2514/6.2022-0275,include,,Automated collision avoidance for UAVs with path recovery; runtime safety interception and mission deviation minimization.,ta-screen-v4,2026-12-16
+doi:10.1016/j.iot.2026.101902,exclude,E1,UAV cybersecurity threat taxonomy; no runtime safety interception or multi-agent collision/cascade detection.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-62083-6_15,exclude,E1,Automated roadwork maintenance system; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.5194/egusphere-egu25-18510,exclude,E1,3D visualization for lunar teleoperation; situational awareness aid but no runtime safety interception mechanism.,ta-screen-v4,2026-12-16
+openalex:W7245613799,exclude,E2,"MASS transition analysis; position paper on maritime autonomy without method, formal result, or empirical study.",ta-screen-v4,2026-12-16
+doi:10.7753/ijsea1312.1014,exclude,E1,"Embedded control for power grid; single-infrastructure monitoring, not multi-agent safety or runtime interception.",ta-screen-v4,2026-12-16
+openalex:W7217415078,include,,AR decision support with Bayesian inference and LLM; latency-constrained real-time safety decisions in high-stakes environments.,ta-screen-v4,2026-12-16
+doi:10.18127/j20700784-202311-04,exclude,E1,Pilot information overload and AI trust; no runtime safety interception or multi-agent system.,ta-screen-v4,2026-12-16
+doi:10.1111/1468-0009.70139,include,,"AI-augmented primary care models; human oversight, deferral, and handoff in clinical decision-making systems.",ta-screen-v4,2026-12-16
+doi:10.64388/irev8i12-1708965,exclude,E1,"SCADA grid automation; single-infrastructure control, not multi-agent safety or runtime interception.",ta-screen-v4,2026-12-16
+doi:10.3384/9789180759595,include,,"Human-swarm interaction for UAV drones; multi-agent control, situational awareness, and human-machine teaming.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.17829969,exclude,E3,Survey of AI-driven IIoT decision-making; review of techniques and frameworks without novel contribution.,ta-screen-v4,2026-12-16
+doi:10.13140/rg.2.2.29109.58084,exclude,E1,"Organizational management of unexpected events; no autonomous systems, safety interception, or multi-agent aspect.",ta-screen-v4,2026-12-16
+openalex:W7135865972,exclude,E1,"Organizational resilience and unexpected events; conceptual article on team autonomy, not autonomous systems safety.",ta-screen-v4,2026-12-16
+doi:10.1201/9781003688174-2,exclude,E1,Generative AI in defence operations; strategic overview without runtime safety interception or multi-agent collision detection.,ta-screen-v4,2026-12-16
+openalex:W7236924126,include,,AIS data mining for ship navigation; multi-agent maritime collision avoidance and encounter-based decision support.,ta-screen-v4,2026-12-16
+doi:10.25144/15918,include,,Advanced autonomy for UUV with onboard sensing and behavioral rules; autonomous environmental response and mission adaptation.,ta-screen-v4,2026-12-16
+doi:10.1007/978-3-031-59167-9_19,exclude,E6,"Man-machine symbiosis UAV for search-rescue; no abstract provided, not retrievable.",ta-screen-v4,2026-12-16
+doi:10.55248/gengpi.6.0625.22102,exclude,E1,Multi-domain surveillance and threat modeling; no runtime safety interception or multi-agent hazard detection primacy.,ta-screen-v4,2026-12-16
+doi:10.1016/j.iot.2026.102033,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+doi:10.1115/1.4064640,exclude,E1,"Extended Reality in design/manufacturing; no safety interception, multi-agent hazard, or latency constraint focus.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.21114759,include,,"AI Safety Operating Layer for aviation with runtime risk detection, human handoff, and compliance automation.",ta-screen-v4,2026-12-16
+doi:10.1007/s00500-026-11455-z,include,,"SOC framework for UAV cybersecurity with real-time anomaly detection, risk quantification, and safety-gated response actions.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.25047546,exclude,E1,Leadership competency framework for human-AI teams; no runtime safety mechanism or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.70183/lijdlr.2026.v04.275,exclude,E1,"Space law and orbital debris; AI role is monitoring/awareness, not runtime safety interception or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+openalex:W7163476544,exclude,E1,"Real-time video stitching for situational awareness; no runtime safety interception, multi-agent hazard, or latency constraint.",ta-screen-v4,2026-12-16
+doi:10.26153/tsw/14559,exclude,E1,Terrestrial radionavigation security; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1016/j.trpro.2026.03.025,include,,Adaptive autonomy in smart grid cybersecurity with game-theoretic defense and dynamic Level-of-Automation regulation.,ta-screen-v4,2026-12-16
+doi:10.3389/frai.2024.1411795,exclude,E3,"Editorial/research topic overview on human-centered AI at work; survey of state-of-the-art, not a primary contribution.",ta-screen-v4,2026-12-16
+doi:10.55041/ijsrem63105,exclude,E1,IoT rescue boat with remote control and GPS; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+openalex:W7220043567,include,,"Multi-agent learning for vehicular services with digital twin, anomaly detection, and security-gated coordination.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.25032370,exclude,E2,Framework for organizing human-AI work tasks; proposes design principles but reports no empirical study or formal result.,ta-screen-v4,2026-12-16
+openalex:W7217178577,exclude,E1,"Vision Transformer surveillance for threat detection; single-agent classifier, no runtime interception or multi-agent hazard.",ta-screen-v4,2026-12-16
+doi:10.70589/jrtcse.2025.13.3.3,exclude,E1,Multi-agent LLM assistant for business analytics; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+openalex:W7233693914,exclude,E1,"Multi-Incident Response Vehicle dataset; supporting material for ADS-emergency interaction, not a primary safety method.",ta-screen-v4,2026-12-16
+doi:10.1109/access.2026.3760360,exclude,E1,"Drones for wildfire suppression; monitoring and reconnaissance, not runtime safety interception or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+doi:10.3837/tiis.2026.11.019,include,,Adaptive dashboard with cognitive load-awareness and deterministic orchestration for emergency decision support.,ta-screen-v4,2026-12-16
+doi:10.2514/1.i011035,exclude,E1,"Helicopter autorotation landing distance computation; single-agent trajectory planning, no safety interception.",ta-screen-v4,2026-12-16
+doi:10.2514/6.2023-2681,include,,Distributed edge decision-making for Urban Air Mobility with inter-UAS coordination and conflict resolution.,ta-screen-v4,2026-12-16
+doi:10.1016/j.oceaneng.2026.128650,exclude,E6,No abstract provided; not retrievable.,ta-screen-v4,2026-12-16
+openalex:W4390172775,exclude,E1,"UAS for physical security and source recovery; situational awareness and inspection, not runtime safety interception.",ta-screen-v4,2026-12-16
+doi:10.24055/kaps.27.5.1,exclude,E1,"Policing paradigm with technology-enabled functions; governance and welfare integration, not runtime safety interception.",ta-screen-v4,2026-12-16
+doi:10.1159/000553191,exclude,E1,"AI-induced deskilling in interventional pulmonology; clinical expertise and automation bias, not safety interception or multi-agent hazard.",ta-screen-v4,2026-12-16
+doi:10.18002/10612/23010,exclude,E1,"Off-topic: labour law and occupational risk prevention in Industry 4.0, not autonomous systems safety.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.22797626,exclude,E1,Remote pipeline operations human decision engineering; not runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.1002/9781118755471.sgd060,exclude,E1,Power distribution grid active network management; no runtime safety interception or multi-agent safety focus.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.22867122,exclude,E2,"Philosophical position on complexity science and system governance; no method, formal result or empirical study.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.20605770,exclude,E2,"Vision statement for sovereign AI framework; no method, system, formal result or empirical study reported.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.20406899,unlabelled,,model returned no usable line,ta-screen-v4,2026-12-16
+openalex:W7217182181,exclude,E1,Cybersecurity threat detection in SaaS; not runtime safety interception or multi-agent autonomous system safety.,ta-screen-v4,2026-12-16
+openalex:W3154399442,exclude,E4,"Lane-keeping assistance system user acceptance study; single-agent driver assistance, not multi-agent safety.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.19565111,exclude,E1,Cloud operations incident response runbooks; not runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.23422089,include,,Runtime-assured multiagent decision-making for emergency landing with deterministic runtime assurance monitor.,ta-screen-v4,2026-12-16
+doi:10.13140/rg.2.2.27418.26565,exclude,E1,Enterprise social transparency risk assessment; not autonomous system safety or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.32657/10356/137147,exclude,E1,Aviation landing system team cognition and mental models; not runtime safety interception or autonomous agent safety.,ta-screen-v4,2026-12-16
+doi:10.2514/6.2020-4177,exclude,E4,"Cubesat autonomy framework for ISR; single-vehicle autonomy, not multi-agent safety interception.",ta-screen-v4,2026-12-16
+doi:10.26077/42pj-7x24,exclude,E4,"Cubesat autonomy and vehicle health management; single-satellite system, not multi-agent safety.",ta-screen-v4,2026-12-16
+doi:10.5194/egusphere-egu26-20032,exclude,E1,"Metocean monitoring infrastructure for USV/UUV testing; environmental sensing, not runtime safety interception.",ta-screen-v4,2026-12-16
+openalex:W7112994028,exclude,E1,"Extended target tracking for ADAS and swarms; tracking and coordination, not runtime safety interception or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.22774659,exclude,E3,"PREreview of human-AI collaboration framework; review/commentary, not original method or empirical study.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.21170021,exclude,E4,"ADAS lane-keeping lateral dynamics control; single-vehicle driver assistance, not multi-agent safety.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.20623382,exclude,E2,"Position paper on human-in-the-loop AI for nuclear operations; no method, formal result or empirical study.",ta-screen-v4,2026-12-16
+doi:10.33012/2023.19326,exclude,E1,Port security drone surveillance with GNSS; not runtime safety interception or multi-agent autonomous system safety.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.19560468,exclude,E1,Quantum-enhanced missile and satellite defence system; not runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+openalex:W7220779080,exclude,E1,"Connected vehicle crash prediction at rail crossings; safety prediction model, not runtime interception or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+doi:10.21677/250911,exclude,E3,"Maritime conference proceedings book; collection of chapters, survey-level overview, not single original contribution.",ta-screen-v4,2026-12-16
+doi:10.54941/ahfe1007098,exclude,E1,"Remote tower automatic aircraft tracking using image recognition; air traffic control support, not runtime safety interception.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.23002517,exclude,E1,Brain-computer interface neuroethics and physical-layer security; not autonomous multi-agent system safety.,ta-screen-v4,2026-12-16
+doi:10.1201/9781420013153,exclude,E3,Handbook chapter collection on mobile middleware infrastructure; no safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.3389/frai.2025.1640609,exclude,E2,"Editorial on ML for cybersecurity; position/vision only, no method, system or empirical study reported.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.18675841,exclude,E2,"Strategic framework document; vision/roadmap only, no method or empirical contribution demonstrated.",ta-screen-v4,2026-12-16
+doi:10.11124/jbies-23-00264,exclude,E1,Scoping review on simulation-based education for healthcare practitioners; off-topic to autonomous systems safety.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.21392447,exclude,E1,Market analysis of space-based electronic warfare; off-topic to autonomous agent safety interception.,ta-screen-v4,2026-12-16
+doi:10.18260/1-2--19236,exclude,E1,"Capstone design project assessment for multi-robot harbor protection; coordination/task allocation, not runtime safety interception.",ta-screen-v4,2026-12-16
+doi:10.5406/19398298.139.2.07,exclude,E2,"Epilogue to special issue; no method, system, formal result or empirical study reported.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.17625228,exclude,E1,"Technical white paper on orbital debris removal via electrodynamic tethers; space engineering, not autonomous agent safety.",ta-screen-v4,2026-12-16
+doi:10.1097/xcs.0000000000001559,exclude,E1,"AI in military medical evacuation and treatment; healthcare application, not autonomous agent safety interception.",ta-screen-v4,2026-12-16
+doi:10.1136/rapm-2024-esra.584,exclude,E1,"Teaching ultrasound-guided nerve blocks to residents; medical education, not autonomous systems safety.",ta-screen-v4,2026-12-16
+doi:10.1093/ajcl/avac018,exclude,E1,"Social enterprise as business form; corporate governance, not autonomous systems.",ta-screen-v4,2026-12-16
+doi:10.1162/afar_a_00534,exclude,E1,"Responses on African art scholarship and language; humanities, not autonomous systems.",ta-screen-v4,2026-12-16
+doi:10.24868/issn.2515-818x.2020.019,include,,Situational awareness and trust in maritime autonomous systems; addresses human takeover and handoff (criterion e).,ta-screen-v4,2026-12-16
+arxiv:2612.24820,include,,Sequential failure detection for VLA policies with timely robot-use agent intervention; addresses runtime monitoring and deferral (criterion a).,ta-screen-v4,2026-12-16
