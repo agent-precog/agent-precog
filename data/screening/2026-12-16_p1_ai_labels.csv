@@ -1,0 +1,78 @@
+record_id,ai_label,ai_code,ai_reason,prompt_version,labelled_on
+doi:10.1109/itsc57777.2023.10422230,exclude,E1,MARL for driving behavior modeling; no runtime safety interception or multi-agent hazard detection as primary claim.,ta-screen-v4,2026-12-16
+doi:10.1109/itsc48978.2021,exclude,E1,"Parameter-sharing MARL for roundabout driving; collision avoidance is constraint, not primary safety focus.",ta-screen-v4,2026-12-16
+arxiv:2612.24939,include,,RehearseBot: sandbox rehearsal with formal safety constraints and runtime feedback before real execution.,ta-screen-v4,2026-12-16
+arxiv:2612.24753,exclude,E1,Closed-loop driving evaluation; traffic-impact analysis but no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+arxiv:2612.24593,exclude,E1,"LLM agent social norm formation; no safety interception, monitoring, or multi-agent hazard detection mechanism.",ta-screen-v4,2026-12-16
+arxiv:2612.24555,include,,Vision-only multi-robot formation with collision avoidance and safe MAPPO coordination policy.,ta-screen-v4,2026-12-16
+arxiv:2612.24553,include,,Collaborative multi-robot carrying with local collision avoidance and decentralized execution.,ta-screen-v4,2026-12-16
+arxiv:2612.22454,exclude,E1,"MIMO network motion control; collision avoidance is one constraint among several, not primary safety claim.",ta-screen-v4,2026-12-16
+arxiv:2612.21433,exclude,E3,"Survey on distributed swarm cognition; review of collective perception and learning, not a method or empirical study.",ta-screen-v4,2026-12-16
+arxiv:2612.16773,include,,LLM-in-the-loop multi-UAV scheduling with closed-loop Perceive-Think-Act-Reflect for wildfire response.,ta-screen-v4,2026-12-16
+arxiv:2612.16198,exclude,E1,"FinTech agentic AI design; no safety interception, monitoring, or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+arxiv:2612.15864,include,,Multi-agent contact-rich loco-manipulation with emergent cooperative passing and competitive defense.,ta-screen-v4,2026-12-16
+arxiv:2612.14348,include,,Multi-agent robot soccer with population-based MARL and emergent coordination behaviors.,ta-screen-v4,2026-12-16
+arxiv:2612.14180,include,,Stress-testing driving models by inserting vulnerable road users; evaluates perception and planning safety.,ta-screen-v4,2026-12-16
+arxiv:2612.13616,exclude,E1,"Taxonomy of remote support functions; classification framework, not a method or empirical study.",ta-screen-v4,2026-12-16
+arxiv:2612.13203,include,,Distributed control barrier functions for multi-agent safety with feasibility-preserving allocation.,ta-screen-v4,2026-12-16
+arxiv:2612.12106,include,,FireNav: multi-agent navigation benchmark with hazard-aware planning and risk-aware cooperative control.,ta-screen-v4,2026-12-16
+arxiv:2612.10434,exclude,E3,"Survey on end-edge-cloud split computing for LLMs and agentic AI; review paper, not a method.",ta-screen-v4,2026-12-16
+arxiv:2612.10422,include,,Distributed natural policy gradient for constrained multi-agent RL with global safety constraints.,ta-screen-v4,2026-12-16
+arxiv:2612.10073,exclude,E1,"Collision identification from telematics; single-vehicle detection, no multi-agent or runtime interception.",ta-screen-v4,2026-12-16
+arxiv:2612.09675,include,,Multi-agent traffic simulation with topology-guided attention; evaluates safety-critical rare maneuvers.,ta-screen-v4,2026-12-16
+arxiv:2612.09197,exclude,E1,"LLM agent for group brainstorming; no safety interception, monitoring, or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+arxiv:2612.07583,include,,Online continual learning with certified timeliness; adaptive runtime for safety-critical autonomous systems.,ta-screen-v4,2026-12-16
+doi:10.1109/cdc51059.2022.9992802,include,,Tethered drone navigation with MPC-based reactive obstacle avoidance and collision prevention.,ta-screen-v4,2026-12-16
+arxiv:2612.05478,include,,FSC-PPO: multi-agent RL with feasible velocity sets for structurally safe navigation.,ta-screen-v4,2026-12-16
+arxiv:2612.03445,exclude,E1,LLM ecosystem selection dynamics; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+arxiv:2612.03058,include,,World models for safety-critical driving scenarios; multi-agent hazard evaluation.,ta-screen-v4,2026-12-16
+arxiv:2612.00673,exclude,E1,"VLA serving optimization; no safety interception, monitoring or multi-agent hazard focus.",ta-screen-v4,2026-12-16
+arxiv:2611.40178,include,,End-to-end driving validation; human supervision and handoff in autonomous systems.,ta-screen-v4,2026-12-16
+arxiv:2611.39243,exclude,E1,Multimodal agent task performance; pattern detection without safety interception focus.,ta-screen-v4,2026-12-16
+arxiv:2611.39220,exclude,E1,Scene change identification for mobile robots; no runtime safety interception or multi-agent hazard.,ta-screen-v4,2026-12-16
+arxiv:2611.39127,include,,Multi-robot collaborative decision-making; safety concerns and structured deliberation protocol.,ta-screen-v4,2026-12-16
+arxiv:2611.37216,include,,Multi-agent LLM safety; opinion homogenization threatens independence of safety checks.,ta-screen-v4,2026-12-16
+arxiv:2611.36849,exclude,E1,Theory of mind benchmark; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+arxiv:2611.36793,include,,Autonomous vehicle networks; hazard detection and cooperative safety decision-making.,ta-screen-v4,2026-12-16
+arxiv:2611.35642,include,,Guardrails for multi-agent interaction; rule enforcement at agent interaction points.,ta-screen-v4,2026-12-16
+arxiv:2611.35556,exclude,E1,Voluntary LLM agent communication; no safety interception or multi-agent hazard focus.,ta-screen-v4,2026-12-16
+arxiv:2611.34586,include,,Collision avoidance with safety certificates; real-time multi-agent navigation constraints.,ta-screen-v4,2026-12-16
+arxiv:2611.33793,exclude,E1,Multi-agent path finding; collision-free paths without runtime safety interception focus.,ta-screen-v4,2026-12-16
+arxiv:2611.33407,exclude,E1,Locomotion controller via self-play; no safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+arxiv:2611.32966,exclude,E1,Terrain-modifying swarm coordination; no runtime safety interception or hazard detection.,ta-screen-v4,2026-12-16
+arxiv:2611.31543,exclude,E1,LLM agent social structure; no runtime safety interception or multi-agent hazard focus.,ta-screen-v4,2026-12-16
+arxiv:2611.30874,include,,Multi-agent path finding with collision avoidance; continuous-time safety constraints.,ta-screen-v4,2026-12-16
+arxiv:2611.30621,include,,Runtime enforcement; system-call mediation prevents malicious agent actions.,ta-screen-v4,2026-12-16
+arxiv:2611.29548,include,,Kinodynamic multi-agent planning; collision-free trajectories with dynamic constraints.,ta-screen-v4,2026-12-16
+arxiv:2611.29069,exclude,E1,LLM agent joint decision-making; no safety interception or multi-agent hazard focus.,ta-screen-v4,2026-12-16
+arxiv:2611.28787,include,,Multi-agent institutional decision-making; escalation and safety-critical judgment evaluation.,ta-screen-v4,2026-12-16
+arxiv:2611.28371,exclude,E1,LLM agent prediction tracking; no runtime safety interception or multi-agent hazard.,ta-screen-v4,2026-12-16
+arxiv:2611.27556,include,,Hierarchical LLM agents for nuclear plant monitoring; safety-critical advisory system.,ta-screen-v4,2026-12-16
+arxiv:2611.27540,include,,Decentralized swarm safety filter; collision avoidance under communication delay.,ta-screen-v4,2026-12-16
+arxiv:2611.24876,exclude,E1,Scenario generation for AV testing; no runtime safety interception or multi-agent hazard detection as primary claim.,ta-screen-v4,2026-12-16
+arxiv:2611.24108,exclude,E1,Multi-agent path finding with collision avoidance as one constraint; not primary safety focus.,ta-screen-v4,2026-12-16
+arxiv:2611.23990,exclude,E2,"Position paper on warranted reuse claims; no implemented method, formal result or empirical study reported.",ta-screen-v4,2026-12-16
+arxiv:2611.23570,include,,Multi-agent LLM system with runtime message-skipping mechanism; latency-constrained safety decisions.,ta-screen-v4,2026-12-16
+arxiv:2611.21264,exclude,E1,"Formation motion planning; collision avoidance is constraint, not primary safety objective.",ta-screen-v4,2026-12-16
+arxiv:2611.21069,include,,Multi-agent cooperative driving with runtime action selection and safety verification before execution.,ta-screen-v4,2026-12-16
+arxiv:2611.20306,include,,Runtime safety filter (CBF) for heterogeneous robot teams; multi-agent collision avoidance primary.,ta-screen-v4,2026-12-16
+arxiv:2611.19731,exclude,E1,"Multi-robot object transport; no safety interception, hazard detection or latency constraint aspect.",ta-screen-v4,2026-12-16
+arxiv:2611.19311,exclude,E1,"LLM-agent market simulation; no safety interception, multi-agent hazard detection or handoff mechanism.",ta-screen-v4,2026-12-16
+arxiv:2611.19190,include,,Safety filter distilled into RL policy; runtime collision prevention for multi-agent teams.,ta-screen-v4,2026-12-16
+doi:10.1146/annurev-control-022724-013959,exclude,E3,Scoping review of agentic robotics and care integration; survey/review article.,ta-screen-v4,2026-12-16
+arxiv:2611.17820,include,,Multi-agent LLM alignment; designated safety lead agent ensures system-level safety at runtime.,ta-screen-v4,2026-12-16
+arxiv:2611.17520,include,,Multi-agent system safety analysis; identifies runtime vulnerabilities when weak sub-agents execute.,ta-screen-v4,2026-12-16
+arxiv:2611.16123,include,,Protocol to isolate message effects on multi-agent LLM safety; controlled execution-grounded measurement.,ta-screen-v4,2026-12-16
+arxiv:2611.15521,exclude,E1,Decentralized multi-agent collaboration; no runtime safety interception or hazard detection primary claim.,ta-screen-v4,2026-12-16
+arxiv:2611.14969,exclude,E1,"VLA serving system for robotic fleet; inference optimization, not safety interception or hazard detection.",ta-screen-v4,2026-12-16
+arxiv:2611.11266,include,,Multi-agent system alignment decay benchmark; runtime trajectory monitoring and safety verification.,ta-screen-v4,2026-12-16
+arxiv:2611.23294,exclude,E1,Root-cause analysis workflow for autonomous vehicles; no runtime safety mechanism or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+arxiv:2612.00011,include,,Multi-agent spacecraft docking with CBF safety filter; runtime collision prevention during MARL execution.,ta-screen-v4,2026-12-16
+arxiv:2612.13755,exclude,E1,Emergent language for multi-agent LLM coordination; no safety interception or hazard detection aspect.,ta-screen-v4,2026-12-16
+doi:10.30574/wjarr.2026.31.1.1935,exclude,E1,Financial risk and fraud detection; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+arxiv:2610.08815,include,,Bounded autonomy framework with runtime safety governance; epistemic-risk-aware state hierarchy and shielding.,ta-screen-v4,2026-12-16
+arxiv:2612.24956,exclude,E1,"Economic simulation with LLM agents; no safety interception, hazard detection or latency constraint.",ta-screen-v4,2026-12-16
+arxiv:2611.34949,exclude,E1,Decentralized service negotiation in value networks; no runtime safety mechanism or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+arxiv:2606.20197,include,,Transformer-Actor-Critic MPC with formal stability guarantees; multi-agent navigation with safety constraints.,ta-screen-v4,2026-12-16
+arxiv:2602.07787,exclude,E1,"Multi-agent Android UI control task; no runtime safety interception, hazard detection, or deferral mechanism.",ta-screen-v4,2026-12-16
+doi:10.1140/epjds/s13688-026-00721-7,exclude,E1,"Studies toxicity adoption in LLM agents; no runtime safety interception, monitoring, or multi-agent hazard detection mechanism.",ta-screen-v4,2026-12-16
