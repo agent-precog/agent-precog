@@ -1,0 +1,134 @@
+record_id,ai_label,ai_code,ai_reason,prompt_version,labelled_on
+arxiv:2612.24422,exclude,E1,Visual planning with world models; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+arxiv:2612.24283,exclude,E1,"Temporal reasoning benchmark for MLLMs and world models; no runtime safety, deferral, or multi-agent safety interception.",ta-screen-v4,2026-12-16
+arxiv:2612.21260,exclude,E1,Long-horizon planning with JEPA world models; no runtime safety interception or multi-agent hazard aspect.,ta-screen-v4,2026-12-16
+arxiv:2612.21000,exclude,E1,"Robot imitation from human videos; no runtime safety interception, deferral, or multi-agent safety property.",ta-screen-v4,2026-12-16
+arxiv:2612.23083,include,,FleetAlign addresses compounding gray failure across multi-agent handovers via world-model planning under uncertainty.,ta-screen-v4,2026-12-16
+arxiv:2612.20875,exclude,E1,Object-centric world model for planning; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+arxiv:2612.18505,exclude,E1,Humanoid motion imitation on terrain; no runtime safety interception or multi-agent safety aspect.,ta-screen-v4,2026-12-16
+arxiv:2612.17246,exclude,E1,"Survey of latent knowledge in foundation models; no method, system or empirical study on safety topics.",ta-screen-v4,2026-12-16
+arxiv:2612.23060,exclude,E1,MRI reconstruction with V-JEPA encoder; medical imaging application unrelated to autonomous agent safety.,ta-screen-v4,2026-12-16
+arxiv:2612.15909,exclude,E1,Camera-controllable world models via latent actions; no runtime safety interception or multi-agent aspect.,ta-screen-v4,2026-12-16
+arxiv:2612.14321,include,,RelWorld refines object state predictions in world models via latent graph representations for multi-agent scenes.,ta-screen-v4,2026-12-16
+arxiv:2612.13701,include,,Twin-in-the-Loop maintains persistent shared state across multi-agent video world models for consistent interactions.,ta-screen-v4,2026-12-16
+arxiv:2612.13192,include,,GraphGit uses scene-graph memory and world modeling for robotic manipulation with checkable state tracking.,ta-screen-v4,2026-12-16
+arxiv:2612.12636,exclude,E1,Predictive representation learning for robot manipulation; no runtime safety interception or multi-agent hazard.,ta-screen-v4,2026-12-16
+arxiv:2612.11970,exclude,E1,Contact world model calibration; no runtime safety interception or multi-agent safety property.,ta-screen-v4,2026-12-16
+arxiv:2612.11606,exclude,E1,Long-horizon planning with JEPA world models; no runtime safety interception or multi-agent aspect.,ta-screen-v4,2026-12-16
+arxiv:2612.11483,exclude,E1,Spatial latent scene representations for world models; no runtime safety interception or multi-agent hazard.,ta-screen-v4,2026-12-16
+arxiv:2612.10187,exclude,E1,Multimodal model evaluation on physics tasks; no runtime safety interception or multi-agent safety aspect.,ta-screen-v4,2026-12-16
+arxiv:2612.09071,include,,Ensemble world models for cooperative humanoid transport with per-robot gradient agreement and uncertainty weighting.,ta-screen-v4,2026-12-16
+arxiv:2612.08855,exclude,E1,Model-based RL with bidirectional world models; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+arxiv:2612.08790,exclude,E1,3D Gaussian world model for future forecasting; no runtime safety interception or multi-agent safety aspect.,ta-screen-v4,2026-12-16
+arxiv:2612.08637,include,,TeamEgoWAM jointly forecasts multi-agent actions and egocentric world states for coordinated group behavior.,ta-screen-v4,2026-12-16
+arxiv:2612.08570,include,,Athena world model for asset defense planning under partial observability with counterfactual reasoning.,ta-screen-v4,2026-12-16
+arxiv:2612.07818,exclude,E1,Bacterial gene expression forecasting; biological application unrelated to autonomous agent safety.,ta-screen-v4,2026-12-16
+arxiv:2612.06101,exclude,E1,Latent action decodability across video environments; no runtime safety interception or multi-agent aspect.,ta-screen-v4,2026-12-16
+arxiv:2612.05986,exclude,E1,"World model scaling for visual realism; no runtime safety interception, deferral, or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+arxiv:2612.05238,exclude,E1,"Video quality assessment via temporal error localization; not about safety interception, deferral, or multi-agent hazards.",ta-screen-v4,2026-12-16
+arxiv:2612.04593,exclude,E2,"Position paper proposing Scientific World Models; no method, formal result, or empirical study reported.",ta-screen-v4,2026-12-16
+arxiv:2612.04110,exclude,E1,"Vision-language navigation for UAVs; spatial world model for flight planning, not runtime safety interception or multi-agent safety.",ta-screen-v4,2026-12-16
+arxiv:2612.03884,include,,Multi-agent world model for ad hoc teamwork; addresses (b) world models over multi-agent state.,ta-screen-v4,2026-12-16
+arxiv:2612.03618,exclude,E1,"Video moment retrieval via textual simulation; not about safety interception, deferral, or multi-agent hazards.",ta-screen-v4,2026-12-16
+arxiv:2612.08155,include,,Multi-agent world model for Counter-Strike; factorized dynamics and observation rendering for multi-agent environments.,ta-screen-v4,2026-12-16
+arxiv:2612.00916,exclude,E1,"Dexterous manipulation with latent world model; single-agent gripper task, no multi-agent or runtime safety aspect.",ta-screen-v4,2026-12-16
+arxiv:2611.41672,exclude,E1,"Vision-language-action policy augmentation via retrieval; single-agent manipulation, no multi-agent or runtime safety interception.",ta-screen-v4,2026-12-16
+arxiv:2611.41523,exclude,E1,"Mechanistic interpretability of driving world models; no runtime safety interception, deferral, or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+arxiv:2611.41454,include,,Multi-agent resilience via latent dynamics prediction under packet loss and adversarial manipulation; addresses (b) and (e) handoff/awareness.,ta-screen-v4,2026-12-16
+arxiv:2611.41120,exclude,E1,"Goal-image planning with world-model predictions; single-agent manipulation, no multi-agent or runtime safety aspect.",ta-screen-v4,2026-12-16
+arxiv:2611.39423,include,,Multi-agent quadruped soccer with online world-model-boosted planning; addresses (b) multi-agent world models.,ta-screen-v4,2026-12-16
+arxiv:2611.35251,exclude,E1,"Assembly sequence planning with world model; single-agent LEGO task, no multi-agent or runtime safety interception.",ta-screen-v4,2026-12-16
+arxiv:2611.34830,include,,"Epistemic uncertainty in world models (JEPA, RSSM); addresses (b) world models and uncertainty for safety decisions.",ta-screen-v4,2026-12-16
+arxiv:2611.35067,exclude,E1,"B-Rep encoder pretraining via predictive learning; CAD geometry, not safety interception or multi-agent systems.",ta-screen-v4,2026-12-16
+arxiv:2611.34509,exclude,E1,"Long-horizon planning with latent world models; single-agent manipulation, no multi-agent or runtime safety aspect.",ta-screen-v4,2026-12-16
+arxiv:2611.34302,exclude,E1,"Human-to-robot skill transfer via co-world model; single-agent manipulation, no multi-agent or runtime safety interception.",ta-screen-v4,2026-12-16
+arxiv:2611.33745,exclude,E1,"Counterfactual world models for robotic manipulation; single-agent task, no multi-agent or runtime safety interception.",ta-screen-v4,2026-12-16
+arxiv:2611.33693,exclude,E1,"4D occupancy forecasting for autonomous driving; world model for prediction, not runtime safety interception or multi-agent hazards.",ta-screen-v4,2026-12-16
+arxiv:2611.33035,exclude,E3,"Survey on hybrid AI for RAN control; review of techniques and capabilities, not a primary method or empirical study.",ta-screen-v4,2026-12-16
+arxiv:2611.32776,exclude,E1,"Latent world models via contrastive action identification; single-agent visual control, no multi-agent or runtime safety aspect.",ta-screen-v4,2026-12-16
+arxiv:2611.32226,exclude,E1,"Latent action pretraining from video; single-agent navigation and manipulation, no multi-agent or runtime safety interception.",ta-screen-v4,2026-12-16
+arxiv:2611.30042,include,,Multi-agent world model for 3D environments with NPC state evolution; addresses (b) world models over multi-agent state.,ta-screen-v4,2026-12-16
+arxiv:2611.30004,include,,Environment-only attacks on embodied AI and consequence-aware defense; addresses (c) multi-agent safety and (a) runtime interception.,ta-screen-v4,2026-12-16
+arxiv:2611.29749,include,,Multi-humanoid coordination with world model predicting team responses to environmental constraints; addresses (b) world models over multi-agent state.,ta-screen-v4,2026-12-16
+arxiv:2611.28815,exclude,E1,"Visual world model for deformable objects; no runtime safety interception, multi-agent hazard detection, or latency/handoff aspects.",ta-screen-v4,2026-12-16
+arxiv:2611.26717,exclude,E1,"Knowledge graph synthesis with LLM agents; no safety interception, world models for multi-agent systems, or safety evaluation.",ta-screen-v4,2026-12-16
+arxiv:2611.24115,include,,Relational world model (graph-based) for long-horizon embodied tasks; addresses (b) world models over graphs and multi-agent state.,ta-screen-v4,2026-12-16
+arxiv:2611.22543,include,,Graph-visual world model coupling for long-horizon robot planning; addresses (b) world models over graphs with structured dynamics.,ta-screen-v4,2026-12-16
+arxiv:2611.20835,include,,Regime-conditioned dynamics for spatio-temporal graphs; addresses (b) latent prediction over graphs and multi-agent state.,ta-screen-v4,2026-12-16
+arxiv:2611.18097,exclude,E1,"Brain MRI representation learning for Alzheimer's diagnosis; no safety interception, multi-agent systems, or autonomous agent safety.",ta-screen-v4,2026-12-16
+arxiv:2611.17775,exclude,E1,"Metric for action-grounded latents in world models; no runtime safety, multi-agent hazard detection, or latency constraints.",ta-screen-v4,2026-12-16
+arxiv:2611.16639,exclude,E1,"Multimodal representation learning theory; no safety interception, world models for multi-agent systems, or autonomous agent safety.",ta-screen-v4,2026-12-16
+arxiv:2611.16579,include,,Action-conditioned JEPA world model for autonomous driving with candidate plan evaluation; addresses (b) world models and (d) real-time inference for safety decisions.,ta-screen-v4,2026-12-16
+arxiv:2610.02864,exclude,E1,"Neural representation learning from brain recordings; no safety interception, multi-agent systems, or autonomous agent safety.",ta-screen-v4,2026-12-16
+arxiv:2609.36677,include,,Recursive event world model for multi-camera tracking with uncertainty propagation; addresses (b) world models over multi-agent state and (e) handoff across cameras.,ta-screen-v4,2026-12-16
+arxiv:2608.27259,include,,Latent evolution operator network for action-conditioned world modeling in manipulation; addresses (b) world models with structured dynamics.,ta-screen-v4,2026-12-16
+arxiv:2605.22164,include,,Trajectory reachability model for world-model-based planning; addresses (b) world models with task-relevant latent scoring.,ta-screen-v4,2026-12-16
+arxiv:2507.23325,include,,Dual latent world models for spatio-temporal lane graph generation in autonomous driving; addresses (b) world models over graphs.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.25229678,exclude,E1,"Graph alignment for link prediction; no safety interception, multi-agent hazard detection, or autonomous system safety.",ta-screen-v4,2026-12-16
+doi:10.21203/rs.3.rs-11826406/v1,include,,Active masking in JEPAs via relational closure operators; addresses (b) world models with structured dependencies and latent prediction.,ta-screen-v4,2026-12-16
+doi:10.48550/arxiv.2611.35168,exclude,E1,"Graph-language pretraining with JEPA; no safety interception, multi-agent systems, or autonomous agent safety evaluation.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.24628083,include,,Physics-constrained autoregressive event world model with conservation laws; addresses (b) world models with structured dynamics and formal guarantees.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.24626888,exclude,E1,"Controlled study of object-state prediction; no runtime safety, multi-agent hazard detection, or autonomous system safety.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.25069503,exclude,E2,Code and result tables deposit for microbial world model; no method or empirical study reported in abstract.,ta-screen-v4,2026-12-16
+doi:10.26562/ijirae.2026.v1312.03,exclude,E1,"IoT network latency prediction; no safety interception, multi-agent hazard detection, or autonomous system safety.",ta-screen-v4,2026-12-16
+doi:10.1109/icdl67399.2026.11817066,exclude,E1,"Dyadic neurophysiological dynamics in caregiver-infant interaction; no autonomous systems, safety interception, or multi-agent safety.",ta-screen-v4,2026-12-16
+doi:10.1109/asyu71790.2026.11772237,exclude,E2,Drug repositioning framework with unresolved limitations and unevaluated pipeline; no method or empirical study fully reported.,ta-screen-v4,2026-12-16
+doi:10.1117/12.3134754,include,,Action-conditioned graph-temporal world model for power-configuration evaluation in wireless networks; addresses (b) world models over graphs.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.24445896,exclude,E2,"Position paper on future AI paradigms; no method, system, formal result or empirical study reported.",ta-screen-v4,2026-12-16
+doi:10.29234/2308-9113-2026-14-4-1-52,exclude,E1,"Medical brain imaging and neurodegenerative disease diagnosis; no safety interception, multi-agent hazard, or autonomous system aspect.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.19632148,include,,Multi-agent learning via compression; addresses emergent equilibrium and coupled dynamics in multi-agent systems.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.24517349,include,,Canvas engineering for diffusion latent dynamics; world model structure with causal macrostructure and applications including robot manipulation.,ta-screen-v4,2026-12-16
+doi:10.4233/uuid:e60e98ec-577e-4ca3-b88c-26e9080e5eac,include,,Dissertation on world models for video prediction and model-based RL; addresses latent prediction and planning under data scarcity.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.18235528,exclude,E2,"Philosophical critique of string theory and V-JEPA; no method, system, formal result or empirical study.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.24853558,include,,Visual world-model planning with learned route coordinates; addresses latent prediction for navigation planning.,ta-screen-v4,2026-12-16
+doi:10.18522/2311-3103-2026-2-71-81,include,,Multi-agent neurocognitive architecture for autonomous robot environment representation; addresses world models and multi-agent systems.,ta-screen-v4,2026-12-16
+doi:10.20944/preprints202606.1203.v2,include,,Reflexive composition in world models with fixed-point analysis; addresses world models and multi-agent performative dynamics.,ta-screen-v4,2026-12-16
+doi:10.1007/978-981-92-8125-1_20,exclude,E6,No abstract provided; cannot screen.,ta-screen-v4,2026-12-16
+doi:10.1038/s41598-026-80541-x,include,,CROWN-UAV: world-model-based planning with runtime filtering and audit traces for UAV navigation; addresses (a) runtime safety filtering and (b) world models.,ta-screen-v4,2026-12-16
+doi:10.26434/chemrxiv.15012031/v5,exclude,E1,"Cyclic peptide permeability prediction; no autonomous system, safety interception, or multi-agent aspect.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.24747406,include,,Project Hive: institutional architecture for multi-agent AI alignment with world model verification and graduated autonomy; addresses (a) runtime safety and (c) multi-agent systems.,ta-screen-v4,2026-12-16
+doi:10.6084/m9.figshare.35083633,include,,"Agentic robotics survey covering perception, planning, control, multi-agent autonomy, and safety gates; addresses (a) safety verification and (c) multi-agent coordination.",ta-screen-v4,2026-12-16
+doi:10.64898/2026.11.25.769343,exclude,E1,"Protein structure representation learning; no autonomous system, safety, or multi-agent aspect.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.24250688,include,,Cohomological guardrails for causal world models with formal verification; addresses (a) runtime verification and (b) world models.,ta-screen-v4,2026-12-16
+doi:10.1145/3859546.3859596,include,,QA correction mechanism with multi-agent collaboration and safety gating for teacher–student interaction; addresses (a) runtime safety interception and (c) multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.24919523,include,,Native multi-agent neural architectures with latent blackboards and asynchronous clocks; addresses (b) world models and (c) multi-agent systems.,ta-screen-v4,2026-12-16
+doi:10.1109/jiot.2026.3759696,include,,Temporal causal deception attacks and reality-consistency defense for graph-enhanced RL in autonomous driving; addresses (a) runtime defense and (b) world models.,ta-screen-v4,2026-12-16
+doi:10.64898/2026.07.21.739810,exclude,E1,"Single-cell spatial multiomics representation learning; no autonomous system, safety, or multi-agent aspect.",ta-screen-v4,2026-12-16
+doi:10.1109/tsmc.2026.3753222,include,,Pedestrian trajectory prediction survey with deployment analysis; addresses (b) latent prediction and (e) human-vehicle interaction for intelligent vehicles.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.24370659,include,,Compact station world models for weather forecasting; addresses (b) world models and latent prediction over multi-station graphs.,ta-screen-v4,2026-12-16
+doi:10.32657/10356/143222,include,,Pedestrian intention prediction with vehicle interaction context; addresses (b) latent prediction and (e) human-vehicle interaction for autonomous vehicles.,ta-screen-v4,2026-12-16
+doi:10.57653/inj.2026.04.01.0066,include,,"Quadruped robotics survey covering world modelling, learned control, foundation models, and sim-to-real; addresses (b) world models and (a) runtime control.",ta-screen-v4,2026-12-16
+doi:10.1016/j.neucom.2026.135699,exclude,E6,No abstract provided; cannot screen.,ta-screen-v4,2026-12-16
+doi:10.1038/s41598-026-82125-1,exclude,E1,"IoT anomaly detection in sensor streams; no runtime safety interception, deferral, or multi-agent hazard aspect.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.20278780,include,,Multimodal routing with disagreement-driven replanning; addresses deferral and safety arbitration between streams.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.24684430,include,,Multi-fidelity test allocation for autonomous driving with world model and versioned evidence ledger.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.24545364,exclude,E1,"Philosophical interpretation of cross-modal convergence; no method, system, or empirical study reported.",ta-screen-v4,2026-12-16
+openalex:W7236534922,include,,Trajectory planning with occupancy prediction and contingency objectives for multi-agent autonomous driving.,ta-screen-v4,2026-12-16
+doi:10.6084/m9.figshare.35009713,exclude,E2,"Speculative connectome-AI fusion framework; no empirical validation, method, or formal result demonstrated.",ta-screen-v4,2026-12-16
+doi:10.1109/smc63593.2026.11788380,exclude,E1,Spatio-temporal traffic forecasting with domain adaptation; no runtime safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+doi:10.21203/rs.3.rs-12054322/v1,exclude,E1,"Video action retrieval with frozen encoders; no safety, deferral, or multi-agent aspect.",ta-screen-v4,2026-12-16
+doi:10.48550/arxiv.2606.02618,include,,"Multi-agent scientific system with calibrated deference, uncertainty tracking, and human-AI collaboration in closed-loop design.",ta-screen-v4,2026-12-16
+doi:10.1007/978-3-032-44649-7_23,exclude,E2,Empty abstract; no contribution evident.,ta-screen-v4,2026-12-16
+openalex:W7252311138,exclude,E1,"DNN training and inference performance optimization; no safety interception, deferral, or multi-agent aspect.",ta-screen-v4,2026-12-16
+doi:10.23919/iccmsocps00092.2026.00059,exclude,E1,Hybrid cloud network telemetry and latency root cause analysis; no safety interception or multi-agent hazard detection.,ta-screen-v4,2026-12-16
+openalex:W7161095254,exclude,E1,"Philosophical aesthetics and education; no AI safety, autonomy, or multi-agent system aspect.",ta-screen-v4,2026-12-16
+doi:10.48448/qhba-hh34,include,,"Keynote on agentic AI challenges including trustworthy collaboration, world models, and multi-agent safety.",ta-screen-v4,2026-12-16
+doi:10.32390/ksmer.2026.63.5.808,include,,"Autonomous mining with Agentic AI and Physical AI; addresses multi-agent systems, safety, and human-AI-robot collaboration.",ta-screen-v4,2026-12-16
+doi:10.48550/arxiv.2612.22271,exclude,E1,"LLM serving simulator for KV-cache management; no safety interception, deferral, or multi-agent aspect.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.17916943,exclude,E2,"Philosophical analysis of foundational contradictions; no method, system, or empirical study.",ta-screen-v4,2026-12-16
+doi:10.12290/xhyxzz.2026-0417,include,,"Parallel orthopedic VLA with closed-loop verification, multi-agent reasoning, and safety constraints for surgical planning.",ta-screen-v4,2026-12-16
+doi:10.26021/16889,exclude,E1,Reinforcement learning for complex fluid dynamics; no runtime safety interception or multi-agent aspect.,ta-screen-v4,2026-12-16
+doi:10.1016/j.neucom.2026.135684,exclude,E2,Empty abstract; no contribution evident.,ta-screen-v4,2026-12-16
+doi:10.55092/rl20260027,include,,"Systematic review of embodied intelligence covering safety, multi-agent collaboration, and evaluation methodologies.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.25251478,exclude,E2,Speculative theorem on consciousness and AI calibration; no empirical validation or formal proof.,ta-screen-v4,2026-12-16
+openalex:W7236972785,include,,"Marine robotics autonomy with supervisory risk control, hazard analysis, and multi-agent AUV/ASV coordination.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.21610993,exclude,E2,"In-silico tests of consciousness theory; no safety interception, deferral, or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.24435656,exclude,E2,Speculative framework for ASI via discrete topology; no empirical validation or implemented system.,ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.24811999,exclude,E2,"Conceptual framework only; no method, formal result, system or empirical study reported.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.24959946,include,,"Multi-agent plasma stabilization with runtime MPC control, latency constraints, world models, and falsification gates.",ta-screen-v4,2026-12-16
+doi:10.5281/zenodo.21748968,exclude,E2,"Philosophical architecture proposal; no method, system, formal result or empirical study.",ta-screen-v4,2026-12-16
+openalex:W7242045582,exclude,E1,"Philosophical analysis of operational equivalence; no runtime safety interception, world models, or multi-agent hazard detection.",ta-screen-v4,2026-12-16
+doi:10.1186/s12868-016-0283-6,exclude,E3,"Conference abstract collection; survey/tutorial level, not a primary research contribution.",ta-screen-v4,2026-12-16
+doi:10.1145/3831664.3837790,exclude,E1,"Task scheduling on heterogeneous hardware; no safety interception, world models, or multi-agent aspects.",ta-screen-v4,2026-12-16
+doi:10.48550/arxiv.2602.11389,include,,World models via latent interventions; causal learning plausibly addresses (b) multi-agent state prediction.,ta-screen-v4,2026-12-16
+s2:cc648443aaa8bdb21663ee3c9dfaafc6b8e5770f,exclude,E2,No abstract provided; cannot assess contribution from title alone.,ta-screen-v4,2026-12-16
