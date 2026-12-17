@@ -17,13 +17,6 @@ on:
     - cron: "17 5 15 * *"        # pillar 3, 05:17 UTC
     - cron: "17 6 15 * *"        # pillar 4, 06:17 UTC
     - cron: "17 7 15 * *"        # pillar 5, 07:17 UTC
-    # One-off catch-up on 16 Dec 2026: pillars 2 to 5 have not been searched since mid-November, and the arXiv arm
-    # of the 15 Dec pillar 1 run timed out. REMOVE these five lines and their env entries after they have run.
-    - cron: "30 8 16 12 *"       # catch-up: pillar 2
-    - cron: "0 9 16 12 *"        # catch-up: pillar 3
-    - cron: "30 9 16 12 *"       # catch-up: pillar 4
-    - cron: "0 10 16 12 *"       # catch-up: pillar 5
-    - cron: "30 10 16 12 *"      # catch-up: pillar 1, arXiv only
   workflow_dispatch:
     inputs:
       pillar:
@@ -43,8 +36,8 @@ permissions:
 
 env:
   AWS_REGION: eu-west-2
-  PILLAR: ${{ github.event.inputs.pillar || (github.event.schedule == '17 4 15 * *' && '2') || (github.event.schedule == '17 5 15 * *' && '3') || (github.event.schedule == '17 6 15 * *' && '4') || (github.event.schedule == '17 7 15 * *' && '5') || (github.event.schedule == '30 8 16 12 *' && '2') || (github.event.schedule == '0 9 16 12 *' && '3') || (github.event.schedule == '30 9 16 12 *' && '4') || (github.event.schedule == '0 10 16 12 *' && '5') || '1' }}
-  DATABASES: ${{ github.event.inputs.databases || (github.event.schedule == '30 10 16 12 *' && 'arxiv') || 'arxiv,openalex,semanticscholar' }}
+  PILLAR: ${{ github.event.inputs.pillar || (github.event.schedule == '17 4 15 * *' && '2') || (github.event.schedule == '17 5 15 * *' && '3') || (github.event.schedule == '17 6 15 * *' && '4') || (github.event.schedule == '17 7 15 * *' && '5') || '1' }}
+  DATABASES: ${{ github.event.inputs.databases || 'arxiv,openalex,semanticscholar' }}
   MODE: ${{ github.event.inputs.mode || 'screen' }}
 
 jobs:
